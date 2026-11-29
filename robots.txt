@@ -8,3 +8,5 @@ User-agent: Claude-SearchBot
 User-agent: PerplexityBot
 User-agent: Google-Extended
 Allow: /
+
+Sitemap: https://jobsquirrel.nz/sitemap.xml
