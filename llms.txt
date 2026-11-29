@@ -1,0 +1,32 @@
+# JobSquirrel
+
+> JobSquirrel is a free (during the beta) job hunting app for Mac, Windows and Linux, with a Chrome extension. Click the squirrel in Chrome's toolbar on a job ad, and JobSquirrel saves the job's details and a full copy of the ad into a library folder on your own computer. It then keeps every application, status, deadline, reminder, CV and cover letter in one place. No account, no ads: your jobs stay on your computer, and we can’t see them.
+
+JobSquirrel has two parts, and you need both: the app (macOS 14 or later; Windows 10 or 11, 64-bit; Linux 64-bit Intel or AMD, as a .deb for Ubuntu, Debian and Linux Mint or an AppImage for others) and the Chrome extension, which saves into the app. It fills in job details on Seek, Trade Me Jobs, LinkedIn, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette; on any other job page it keeps a copy and fills in at least the title. The app goes online only to check GitHub once a day for a new version (this can be turned off in Settings), to download new versions, and when you chat with your own AI.
+
+## Install
+
+- [Install the app and the extension](https://jobsquirrel.nz/help.html#install): downloads for Mac, Windows and Linux, the start page and your first library
+- [New versions of the app](https://jobsquirrel.nz/help.html#updates): the daily update check, Update and restart
+- [Uninstall](https://jobsquirrel.nz/help.html#uninstall): remove the app, the extension and their settings on each system
+- [Download page](https://github.com/foxnz/landfern/releases/latest): every release on GitHub, with checksums
+
+## Use JobSquirrel
+
+- [Save a job](https://jobsquirrel.nz/help.html#save): click the squirrel on a job ad; add missing details with Select or by typing
+- [Supported sites](https://jobsquirrel.nz/help.html#sites): the job sites where JobSquirrel fills in the details for you
+- [Find your jobs](https://jobsquirrel.nz/help.html#find): sidebar, filters, saved filters, Board, Table and List, search and Quick Open
+- [Keep track of applications](https://jobsquirrel.nz/help.html#track): statuses, CVs and cover letters, reminders and the saved page
+- [Chat about a job with your own AI](https://jobsquirrel.nz/help.html#chat): Claude Code or Codex opens inside JobSquirrel with copies of the job, under your own account
+- [Folders and libraries](https://jobsquirrel.nz/help.html#folders): folders and tags for your jobs, and a library for each job hunt
+- [Keyboard shortcuts](https://jobsquirrel.nz/help.html#keys): shortcuts for Mac, and for Windows and Linux
+
+## Privacy
+
+- [Your data](https://jobsquirrel.nz/help.html#data): what stays on your computer, the only times the app goes online, backups and the Trash
+
+## Help
+
+- [Something wrong?](https://jobsquirrel.nz/help.html#trouble): fixes for common problems
+- [Contact](https://jobsquirrel.nz/contact.html): tell us what is broken, confusing or missing
+- [Home page](https://jobsquirrel.nz/): what JobSquirrel does, and questions people ask
