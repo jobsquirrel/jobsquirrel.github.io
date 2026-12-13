@@ -7,10 +7,18 @@
 <meta name="description" content="Your personal all-in-one job hunting dashboard. An app that saves the job ads you find, then keeps every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows and Linux.">
 <link rel="canonical" href="https://jobsquirrel.nz/">
 <link rel="icon" href="squirrel.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fff8f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16110d" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
 <meta property="og:title" content="JobSquirrel: your all-in-one job hunting dashboard">
-<meta property="og:description" content="Save the job ads you find. Keep every application, deadline, interview and CV in one place.">
+<meta property="og:description" content="Save the job ads you find. Keep every application, deadline, interview and CV in one place, on your own computer.">
 <meta property="og:url" content="https://jobsquirrel.nz/">
-<meta property="og:image" content="https://jobsquirrel.nz/screens/board.png">
+<meta property="og:image" content="https://jobsquirrel.nz/media/og-board.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="media/mac-board.webp" type="image/webp" media="(prefers-color-scheme: light)">
+<link rel="preload" as="image" href="media/mac-board-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -20,7 +28,8 @@
   "operatingSystem": "macOS, Windows, Linux",
   "applicationCategory": "BusinessApplication",
   "url": "https://jobsquirrel.nz/",
-  "image": "https://jobsquirrel.nz/screens/board.png",
+  "image": "https://jobsquirrel.nz/media/og-board.jpg",
+  "screenshot": ["https://jobsquirrel.nz/media/mac-board.webp", "https://jobsquirrel.nz/media/mac-list.webp", "https://jobsquirrel.nz/media/ext-popup.webp"],
   "description": "Your personal all-in-one job hunting dashboard. An app that saves the job ads you find, then keeps every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows and Linux.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NZD" }
 }
@@ -75,196 +84,200 @@
 }
 </script>
 </head>
-<body>
-
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="/"><img src="squirrel.svg" alt="" width="40" height="33"> JobSquirrel</a>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="squirrel.svg" alt="" width="36" height="30"> JobSquirrel</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
       <a href="#extension">Extension</a>
+      <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
       <a href="help.html">Help</a>
-      <a href="contact.html">Contact</a>
     </nav>
-  </header>
-</div>
-
-<main>
-  <div class="wrap hero">
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter></svg>
-<svg viewBox="10 10 190 175" class="sq hero-sq" role="img" aria-label="A hand-drawn squirrel holding a job ad. Click it to drop an acorn."><g filter="url(#rough)">
-<g class="tailg"><path class="tail" transform="translate(2.5 2)" d="M118 166 C176 166 194 110 178 74 C164 42 124 28 110 52 C102 67 117 78 132 72 C152 66 158 100 148 126 C140 146 126 152 112 151 Z"/><path class="ink" d="M118 166 C176 166 194 110 178 74 C164 42 124 28 110 52 C102 67 117 78 132 72 C152 66 158 100 148 126 C140 146 126 152 112 151"/>
-<path class="ink thin" d="M163 70 C172 90 170 118 158 140 M150 50 C158 54 164 60 168 68 M126 45 C132 42 140 43 146 46"/></g>
-<g transform="translate(2.5 2)"><path class="fur" d="M68 172 C58 140 68 106 94 101 C122 98 132 132 126 172 Z"/><path class="fur" d="M56 93 C50 80 59 61 80 60 C99 60 107 75 105 89 C103 103 90 109 78 107 C67 106 61 101 56 93 Z"/><path class="fur" d="M83 63 L88 42 L97 65 Z"/><path class="belly" d="M82 170 C77 146 83 122 99 120 C112 122 114 146 110 170 Z"/></g>
-<path class="ink" d="M68 172 C58 140 68 106 94 101 C122 98 132 132 126 172"/><path class="ink" d="M56 93 C50 80 59 61 80 60 C99 60 107 75 105 89 C103 103 90 109 78 107 C67 106 61 101 56 93 Z"/>
-<path class="ink" d="M83 63 L88 42 L97 65 M88 42 L86 36 M88 42 L92 37"/>
-<path class="ink thin" d="M88 140 C86 152 87 162 90 170 M104 138 C107 150 107 160 104 170"/>
-<ellipse class="cheek" cx="85" cy="93" rx="6" ry="4"/>
-<g class="eye"><circle class="dot" cx="74" cy="80" r="4"/><circle class="shine" cx="75.5" cy="78.5" r="1.3"/></g>
-<circle class="dot" cx="55" cy="90" r="2.8"/>
-<path class="ink thin" d="M60 97 C63 100 67 100 69 98"/>
-<path class="paper" d="M50 110 L82 106 L86 150 L54 154 Z"/>
-<path class="pink" d="M50 110 L82 106 L86 150 L54 154 Z"/>
-<text class="hand" x="56" y="124" font-size="10" transform="rotate(-7 66 124)">JOB</text>
-<path class="pink thin" d="M57 132 L79 129 M58 139 L80 136 M59 146 L74 144"/><path class="ink thin" d="M76 122 C82 120 85 126 80 129 M77 136 C83 135 85 141 79 143"/>
-<path class="ink" d="M64 173 C70 167 84 167 90 173 M106 173 C112 167 126 167 132 173"/>
-<path class="ink thin" d="M20 176 C70 172 140 179 192 175"/>
-<g class="drop"><ellipse class="nut" cx="150" cy="44" rx="7" ry="9"/><path class="cap" d="M142 39 C142 31 158 31 158 39 Z"/>
-<ellipse class="ink thin" cx="150" cy="44" rx="7" ry="9"/><path class="ink thin" d="M142 39 C142 31 158 31 158 39 Z"/></g>
-</g></svg>
-    <h1>Your personal all-in-one <u>job hunting dashboard.</u></h1>
-    <p>An app that saves the job ads you find, then keeps every application, deadline, interview and CV in one place.</p>
-    <div class="get">
-      <div class="card"><div class="step">1</div><h3>The app</h3><p>Keeps your job library on your computer.</p>
-        <a class="btn primary" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
-        <p class="other">All systems: <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Mac</a> · <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe">Windows</a> · Linux <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb">.deb</a> or <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage">AppImage</a></p></div>
-      <svg class="plus" viewBox="0 0 30 30" aria-hidden="true"><path class="ink" d="M15 4 C14 12 16 19 15 26 M4 15 C12 14 19 16 26 15" filter="url(#rough)"/></svg>
-      <div class="card"><div class="step">2</div><h3>The Chrome extension</h3><p>Saves the job ad you are reading into the app.</p>
-        <a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip">Download the extension</a>
-        <p class="other"><a href="#extension">How to add it</a>. The app shows you too.</p></div>
-    </div>
-    <p class="small">You need both: the extension saves into the app.</p>
-    <div class="cta"><a class="btn ghost" href="https://github.com/foxnz/landfern">Star on GitHub</a></div>
-    <p class="small">Free during the beta · No account · macOS 14 or later · Windows 10 or 11 (<a href="#windows-warning">if it warns you</a>) · Linux (x64): .deb for Ubuntu, Debian and Mint, AppImage for others (<a href="help.html#install">which one?</a>)</p>
-    <div class="tour">
-      <div class="tour-tabs" role="tablist" aria-label="Look inside JobSquirrel">
-        <button type="button" role="tab" id="tour-board" aria-controls="tour-panel" aria-selected="true" tabindex="0" data-shot="board">Board</button>
-        <button type="button" role="tab" id="tour-saved-page" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="saved-page">Saved ad</button>
-        <button type="button" role="tab" id="tour-library" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="library">Job details</button>
-        <button type="button" role="tab" id="tour-cvs" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="cvs">CVs</button>
-        <button type="button" role="tab" id="tour-agent" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="agent">AI chat</button>
-      </div>
-      <figure class="shot tour-panel" id="tour-panel" role="tabpanel" aria-labelledby="tour-board">
-        <div class="tour-shot" data-shot="board"><picture><source media="(prefers-color-scheme: dark)" srcset="screens/board-dark.png"><img src="screens/board.png" width="1600" height="1000" alt="The board: jobs as cards in columns from Interested to Interview, with the selected job's salary, closing date, follow-up, tags and CV at the right."></picture></div>
-        <div class="tour-shot" data-shot="saved-page" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="screens/saved-page-dark.png"><img src="screens/saved-page.png" width="1600" height="1000" loading="lazy" alt="A job selected in the list, with its saved copy of the ad at the right: the company, the title and the role, as the ad showed them."></picture></div>
-        <div class="tour-shot" data-shot="library" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="screens/library-dark.png"><img src="screens/library.png" width="1600" height="1000" loading="lazy" alt="The list of jobs, with the selected job's details at the right: status, salary, closing date, follow-up, tags, CV and notes."></picture></div>
-        <div class="tour-shot" data-shot="cvs" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="screens/cvs-dark.png"><img src="screens/cvs.png" width="1600" height="1000" loading="lazy" alt="The CVs page: each version of a CV, how many jobs it was sent with, and whether every AI chat gets it."></picture></div>
-        <div class="tour-shot" data-shot="agent" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="screens/agent-dark.png"><img src="screens/agent.png" width="1600" height="1000" loading="lazy" alt="The Agent page for a job: Claude Code and Codex, both signed in, each with Open Chat, and a plain terminal."></picture></div>
-      </figure>
-    </div>
+    <a class="btn small primary" href="#download">Download</a>
   </div>
+</header>
 
-  <section id="why">
+<main id="main">
+  <section class="hero">
     <div class="wrap">
-      <h2>Sound familiar?</h2>
-      <div class="swaps">
-        <div class="card"><p><s>The ad is gone before your interview.</s></p><p><b>You keep your own copy of it.</b></p></div>
-        <div class="card"><p><s>“Which CV did I send them?”</s></p><p><b>It’s right there, with the job.</b></p></div>
-        <div class="card"><p><s>You missed the closing date.</s></p><p><b>You get a reminder first, when you know the date.</b></p></div>
-        <div class="card"><p><s>A spreadsheet you stopped updating.</s></p><p><b>A board. Drag a card, done.</b></p></div>
+      <p class="pill">Free during the beta · No account · Mac, Windows and Linux</p>
+      <h1>Your personal all-in-one<br> job hunting dashboard.</h1>
+      <p class="sub">Save the job ads you find from Chrome. JobSquirrel keeps every application, deadline, interview and CV in one place, on your own computer.</p>
+      <div class="cta">
+        <a class="btn primary big" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
+        <a class="btn big" href="#download">Other systems and the Chrome extension</a>
+      </div>
+      <p class="fine">macOS 14 or later · Windows 10 or 11 · Linux x64 (.deb or AppImage) · Works with Google Chrome</p>
+    </div>
+    <div class="wrap wide">
+      <div class="tour">
+        <div class="tour-tabs" role="tablist" aria-label="Look inside JobSquirrel">
+          <button type="button" role="tab" id="tour-board" aria-controls="tour-panel" aria-selected="true" tabindex="0" data-shot="board">Board</button>
+          <button type="button" role="tab" id="tour-table" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="table">Table</button>
+          <button type="button" role="tab" id="tour-list" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="list">List and details</button>
+          <button type="button" role="tab" id="tour-saved" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="saved">Saved ad</button>
+          <button type="button" role="tab" id="tour-ext" aria-controls="tour-panel" aria-selected="false" tabindex="-1" data-shot="ext">Chrome extension</button>
+        </div>
+        <figure class="shot hero-shot" id="tour-panel" role="tabpanel" aria-labelledby="tour-board">
+          <div class="tour-shot" data-shot="board"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-board-dark.webp" type="image/webp"><img src="media/mac-board.webp" width="1600" height="1000" fetchpriority="high" alt="The Board: jobs as cards in columns from Saved and Interested to Applied, Interview and Offer, each card with its company, closing date or next step."></picture></div>
+          <div class="tour-shot" data-shot="table" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-table-dark.webp" type="image/webp"><img src="media/mac-table.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Table: one row per job with company, status, excitement stars, next step, closing date and applied date."></picture></div>
+          <div class="tour-shot" data-shot="list" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-list-dark.webp" type="image/webp"><img src="media/mac-list.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The List with a job selected, and its details at the right: status, salary, stars, folder, closing date, follow-up, next step, tags and CV."></picture></div>
+          <div class="tour-shot" data-shot="saved" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-saved-page-dark.webp" type="image/webp"><img src="media/mac-saved-page.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job selected in the list, with its saved copy of the ad at the right, as the ad showed it."></picture></div>
+          <div class="tour-shot" data-shot="ext" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/ext-popup-dark.webp" type="image/webp"><img src="media/ext-popup.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job ad in Chrome with the JobSquirrel popup open: Saved to JobSquirrel, with folder, status and tags, and a Show in App button."></picture></div>
+          <figcaption>The app on macOS with a demo library of made-up jobs.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sites" aria-label="Job sites">
+    <div class="wrap">
+      <p class="sites-lead">Fills in the job details for you on</p>
+      <ul class="site-list"><li>Seek</li><li>LinkedIn</li><li>Trade Me Jobs</li><li>Indeed</li><li>SEEK Grad</li><li>Prosple</li><li>Student Job Search</li><li>SEEK Volunteer</li><li>Hays</li><li>Education Gazette</li></ul>
+      <p class="sites-more">On any other job page it keeps a full copy and fills in at least the title.</p>
+    </div>
+  </section>
+
+  <section class="forms" id="forms">
+    <div class="wrap">
+      <p class="eyebrow">Two parts, one flow</p>
+      <h2>A desktop app, and a Chrome extension that feeds it.</h2>
+      <p class="lead">You need both. The extension saves the ad you are reading; the app keeps your job library on your computer, where you track every application.</p>
+      <div class="form-cards">
+        <a class="form-card" href="#features">
+          <div class="form-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1 19h22"/></svg><div><h3>The desktop app</h3><p>Mac, Windows and Linux</p></div></div>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-list-dark.webp" type="image/webp"><img src="media/mac-list.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The JobSquirrel app on macOS: the list of jobs with a sidebar of folders, tags and documents, and the selected job's details."></picture>
+          <p class="form-note">On Windows and Linux the window is the same, with the menu under ☰ and the window buttons at the top right.</p>
+        </a>
+        <a class="form-card" href="#extension">
+          <div class="form-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h3a2 2 0 0 1 4 0v0h3v5a2 2 0 0 1 0 4v6h-5a2 2 0 0 0-4 0H5v-6a2 2 0 0 0 0-4V3z"/></svg><div><h3>The Chrome extension</h3><p>Click the squirrel on a job ad</p></div></div>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="media/ext-popup-dark.webp" type="image/webp"><img src="media/ext-popup.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job ad in Chrome with the JobSquirrel popup: Saved to JobSquirrel, Folder, Status and Tags, Edit details and Show in App."></picture>
+          <p class="form-note">Saving a job ad into a demo library. Anything the page doesn’t show, you can add in the popup.</p>
+        </a>
       </div>
     </div>
   </section>
 
   <section id="features">
     <div class="wrap">
-      <h2>Meet JobSquirrel.</h2>
-      <p class="lead">From the ad you spot to the offer you sign.</p>
-      <div class="feature" id="save">
+      <p class="eyebrow">Features</p>
+      <h2>From the ad you spot to the offer you sign.</h2>
+      <article class="feature" id="save">
         <div class="feature-text">
-          <h3>Save with a click.</h3>
+          <p class="eyebrow">Save</p>
+          <h3>Save a job ad from Chrome.</h3>
           <p>Spotted a role on Seek, LinkedIn or Trade Me Jobs? Click the squirrel in Chrome’s toolbar. JobSquirrel fills in what the ad shows, such as the title, company, pay and location, and keeps a full copy of the ad.</p>
-          <ul class="points"><li>Seek, LinkedIn, Indeed, Trade Me Jobs, and a copy of other job pages too</li><li><b>Show in App</b> takes you straight to it</li><li>Saved it before? The popup says so</li></ul>
+          <ul class="points"><li>Choose the folder, status and tags as you save</li><li><b>Show in App</b> takes you straight to the job</li><li>Saved it before? The popup says so</li></ul>
         </div>
-        <figure class="shot"><img src="screens/save-job.gif" width="1600" height="1000" loading="lazy" alt="On a job ad in Chrome, a click on the squirrel saves the job, and Show in App opens it in JobSquirrel."></figure>
-      </div>
-      <div class="feature flip" id="copy">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/ext-popup-dark.webp" type="image/webp"><img src="media/ext-popup.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job ad in Chrome with the JobSquirrel popup: Saved to JobSquirrel, Folder, Status and Tags, Edit details and Show in App."></picture><figcaption>The popup on a made-up careers page.</figcaption></figure>
+      </article>
+
+      <article class="feature flip" id="copy">
         <div class="feature-text">
-          <h3>Keep every ad.</h3>
-          <p>Ads come down when the job closes, often just before your interview. Your copy stays, as the ad looked, and opens without the internet.</p>
-          <ul class="points"><li>The whole ad: the role, what they want, how to apply</li><li><b>Open Original</b> when the live ad is still there</li></ul>
+          <p class="eyebrow">Keep</p>
+          <h3>Keep every ad, even after it comes down.</h3>
+          <p>Ads disappear when the job closes, often just before your interview. Your copy stays as the ad looked, and opens without the internet.</p>
+          <ul class="points"><li>The whole ad: the role, what they want, how to apply</li><li><b>Open Original</b> while the live ad is still up</li><li><b>Open Larger</b> to read it in its own window</li></ul>
         </div>
-        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="screens/saved-page-dark.png"><img src="screens/saved-page.png" width="1600" height="1000" loading="lazy" alt="A job selected in the list, with its saved copy of the ad at the right."></picture></figure>
-      </div>
-      <div class="feature" id="track">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-saved-page-dark.webp" type="image/webp"><img src="media/mac-saved-page.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job selected in the list, with its saved copy of the ad at the right."></picture><figcaption>The saved copy of an ad, next to your list.</figcaption></figure>
+      </article>
+
+      <article class="feature" id="track">
         <div class="feature-text">
-          <h3>Track every application.</h3>
-          <p>Drag a card from Applied to Interview, and the job follows. Use the Board, a Table or a List, whichever suits you.</p>
-          <ul class="points"><li>Status, applied date, follow-up and next step</li><li>Interview notes, stars for how keen you are, fields of your own</li><li>Folders and tags for each job hunt</li></ul>
+          <p class="eyebrow">Track</p>
+          <h3>Board, Table or List: track it your way.</h3>
+          <p>Drag a card from Applied to Interview and the job follows. Switch to a Table to compare jobs at a glance, or a List for the details.</p>
+          <ul class="points"><li>Statuses from Saved to Offer, and your own</li><li>Sort and filter by status, company, location, folder, tag or site</li><li><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd> to switch views (<kbd>Ctrl</kbd> on Windows and Linux)</li></ul>
         </div>
-        <figure class="shot"><img src="screens/organise.gif" width="1600" height="1000" loading="lazy" alt="Dragging a card from the Applied column to the Interview column changes the job's status."></figure>
-      </div>
-      <div class="feature flip" id="find">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-table-dark.webp" type="image/webp"><img src="media/mac-table.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Table view: title, company, status, excitement stars, next step and closing date for each job."></picture><figcaption>The Table, with the details panel hidden.</figcaption></figure>
+      </article>
+
+      <article class="feature flip" id="details">
         <div class="feature-text">
-          <h3>Find it again.</h3>
-          <p>Search your jobs, then narrow them down by status, company, location, folder, tag or site. Keep the filters you use often in the sidebar.</p>
-          <ul class="points"><li>Finds jobs by title, company, place, tag or folder</li><li>Saved filters, one click away</li></ul>
+          <p class="eyebrow">Details</p>
+          <h3>Everything about a job, in one panel.</h3>
+          <p>Salary, closing date, the date you applied and the next step. Rate how keen you are, write notes, and keep a record of each interview: when, which round, who with, and what they asked.</p>
+          <ul class="points"><li>Interviews, stars, next step and notes</li><li>Fields of your own, and files kept with the job</li><li>A history of every status change</li></ul>
         </div>
-        <figure class="shot"><img src="screens/search-filter.gif" width="1600" height="1000" loading="lazy" alt="Typing “developer” in Search, then choosing a status, narrows the list."></figure>
-      </div>
-      <div class="feature" id="cvs-feature">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-interviews-dark.webp" type="image/webp"><img src="media/mac-interviews.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The details panel showing two interviews for a job: a phone screen and a technical round, each with date, who it was with and notes."></picture><figcaption>Interviews in the details panel.</figcaption></figure>
+      </article>
+
+      <article class="feature" id="reminders">
         <div class="feature-text">
+          <p class="eyebrow">Remind</p>
+          <h3>Never miss a closing date or a follow-up.</h3>
+          <p>Set a follow-up day and time on any job. JobSquirrel reminds you then, and before a closing date. Every reminder waits for you under the bell.</p>
+          <ul class="points"><li>Three days before a closing date, and on the day</li><li><b>Done</b> or <b>Snooze</b> from the list</li><li>Reminders are checked on your computer</li></ul>
+        </div>
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-reminders-dark.webp" type="image/webp"><img src="media/mac-reminders.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Reminders list under the bell: two Time to follow up reminders, each with Done and Snooze."></picture><figcaption>Follow-up reminders under the bell.</figcaption></figure>
+      </article>
+
+      <article class="feature flip" id="cvs">
+        <div class="feature-text">
+          <p class="eyebrow">Documents</p>
           <h3>Know which CV you sent.</h3>
           <p>Keep each version of your CV and cover letter in one place, and link it to the jobs you sent it with. When they call, you know exactly what they read.</p>
-          <ul class="points"><li>PDF and Word files, kept with your jobs</li><li>See how many jobs used each version</li></ul>
+          <ul class="points"><li>PDF and Word files, kept in your library</li><li>See how many jobs used each version</li><li>Pick the CV every AI chat gets</li></ul>
         </div>
-        <figure class="shot crop" style="--ar: 2 / 1; --pos: left top"><picture><source media="(prefers-color-scheme: dark)" srcset="screens/cvs-dark.png"><img src="screens/cvs.png" width="1600" height="1000" loading="lazy" alt="The CVs page: two CV versions, how many jobs used each, and an In every chat tick."></picture></figure>
-      </div>
-      <div class="feature flip" id="ai">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-cvs-dark.webp" type="image/webp"><img src="media/mac-cvs.webp" width="1460" height="780" loading="lazy" decoding="async" alt="The CVs page: two CV versions, the file, the date added, how many jobs used each, and an In every chat tick."></picture><figcaption>The CVs page.</figcaption></figure>
+      </article>
+
+      <article class="feature" id="ai">
         <div class="feature-text">
-          <h3>Prepare with your own AI.</h3>
-          <p>Ask for a cover letter, interview questions, or what the employer really wants. <b>Claude Code</b> or <b>Codex</b> opens inside JobSquirrel with a copy of the ad, your notes and your CV.</p>
-          <ul class="points"><li>Your own Claude or ChatGPT plan, signed in as you</li><li>Use what it writes as this job’s cover letter, in one click</li><li>JobSquirrel sells no AI and sends nothing itself</li></ul>
+          <p class="eyebrow">Prepare</p>
+          <h3>Chat about a job with your own AI.</h3>
+          <p>Right-click a job and choose <b>Chat About This Job</b>. <b>Claude Code</b> or <b>Codex</b> opens in a terminal inside JobSquirrel, with a copy of the ad, your notes and your CV, signed in to your own account.</p>
+          <ul class="points"><li>Ask for a cover letter, interview questions, or what the employer really wants</li><li><b>Use as This Job’s Cover Letter</b> in one click</li><li>JobSquirrel sells no AI and sends nothing itself</li></ul>
         </div>
-        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="screens/agent-dark.png"><img src="screens/agent.png" width="1600" height="1000" loading="lazy" alt="The Agent page for a job: Claude Code and Codex, both signed in, each with Open Chat."></picture></figure>
-      </div>
-      <div class="feature" id="seek">
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-agent-dark.webp" type="image/webp"><img src="media/mac-agent.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Agent tab for a job: Claude Code and Codex, both signed in, each with Open Chat, and a plain terminal."></picture><figcaption>The Agent tab; pictured with stand-in programs, so no AI ran.</figcaption></figure>
+      </article>
+
+      <article class="feature flip" id="find">
         <div class="feature-text">
-          <h3>Spot what you saved.</h3>
-          <p>On Seek’s search results, the jobs you saved carry a label with their status.</p>
-          <ul class="points"><li>Turn it on in the extension’s settings</li><li>Checked against your own library, on your computer</li></ul>
+          <p class="eyebrow">Find</p>
+          <h3>Find any job in a keystroke.</h3>
+          <p>Search by title, company, place, tag or folder, then narrow it down with filters. <b>Quick Open</b> jumps straight to a job by its title or company.</p>
+          <ul class="points"><li><kbd>⌘K</kbd> for Quick Open (<kbd>Ctrl K</kbd> on Windows and Linux)</li><li>Save the filters you use often in the sidebar</li><li>Folders and tags for each job hunt</li></ul>
         </div>
-        <figure class="shot crop" style="--ar: 16 / 10; --pos: center top"><picture><img src="screens/seek-labels.png" width="1600" height="1000" loading="lazy" alt="Seek search results where saved jobs carry a JobSquirrel label with their status: Interested, Applied, Interview, Offer."></picture></figure>
-      </div>
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-quick-open-dark.webp" type="image/webp"><img src="media/mac-quick-open.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Quick Open over the list: typing dev shows matching jobs with their company and status."></picture><figcaption>Quick Open.</figcaption></figure>
+      </article>
+
+      <article class="feature" id="seek">
+        <div class="feature-text">
+          <p class="eyebrow">Browse</p>
+          <h3>Spot what you already saved.</h3>
+          <p>Turn on the labels in the extension’s settings, and Seek’s search results show a JobSquirrel label with the status of each job you saved.</p>
+          <ul class="points"><li>Checked against your own library, on your computer</li><li>Off until you turn it on</li></ul>
+        </div>
+        <figure class="shot"><picture><img src="media/ext-seek-labels.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Search results where saved jobs carry a JobSquirrel label with their status: Interested, Applied, Interview, Offer."></picture><figcaption>A demo page laid out like Seek’s results; the labels are the extension’s own.</figcaption></figure>
+      </article>
+
     </div>
   </section>
 
-  <section id="more">
+  <section id="more" class="tinted">
     <div class="wrap">
-      <h2>Also in the box</h2>
-      <div class="more">
-        <div class="card"><div class="icon" aria-hidden="true">⏰</div><h3>Reminders</h3><p>Before a closing date, and on the day you planned to follow up.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">📁</div><h3>Folders and tags</h3><p>One folder for each hunt, tags for everything else.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">📚</div><h3>Several libraries</h3><p>Keep this year’s hunt apart from the last one.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">📦</div><h3>Back up in one go</h3><p><b>Export Backup…</b> puts a whole library in one zip file.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">🗑️</div><h3>A Trash</h3><p>Deleted by mistake? Restore it.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">⬆️</div><h3>Updates in the app</h3><p>When a new version is out, a card shows what is new. Click <b>Update</b>, then restart.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">🌙</div><h3>Light and dark</h3><p>Follows your computer’s setting.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">⌨️</div><h3>Keyboard shortcuts</h3><p>Keys for the things you do most. <a href="help.html#keys">See them</a></p></div>
+      <p class="eyebrow">Also in the box</p>
+      <h2>The small things that add up.</h2>
+      <div class="grid4">
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><h3>Folders and tags</h3><p>One folder for each hunt, tags for everything else.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="16" rx="1"/><path d="M17 5l3.5 14"/></svg><h3>Several libraries</h3><p>Keep this year’s hunt apart from the last one.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><h3>Back up in one go</h3><p><b>Export Backup…</b> puts a whole library in one zip file.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><h3>A Trash</h3><p>Deleted by mistake? Restore it.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg><h3>Files with each job</h3><p>Add your own files to any job.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></svg><h3>Updates in the app</h3><p>A card shows what is new. Click <b>Update</b>, then restart.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></svg><h3>Light and dark</h3><p>Follows your computer, or choose one in Settings.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg><h3>Keyboard shortcuts</h3><p>Keys for the things you do most. <a href="help.html#keys">See them</a></p></div>
       </div>
-    </div>
-  </section>
-
-  <section id="extension">
-    <div class="wrap">
-      <h2>Add it to Chrome: one drag</h2>
-      <p class="lead">The app shows you how, and its copy of the extension updates itself. No app at hand? Download the extension and drag it in.</p>
-      <div class="cta left"><a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip">Download Chrome extension</a></div>
-      <div class="steps">
-        <div class="card"><div class="step">1</div><h3>Open Chrome’s extensions</h3><p>Click <b>⋮</b> (top right) → <b>Extensions</b> → <b>Manage Extensions</b>. Turn on <b>Developer mode</b>, top right, and leave it on.</p></div>
-        <svg class="arrow" viewBox="0 0 46 30" aria-hidden="true"><path class="ink thin" d="M3 18 C15 8 28 22 40 13 M33 9 L41 13 L35 20" filter="url(#rough)"/></svg>
-        <div class="card"><div class="step">2</div><h3>Drag it in</h3><p>Drag the <b>JobSquirrel extension</b> tile from the app onto that page. Or drag the downloaded file from your Downloads folder; no need to unzip.</p></div>
-        <svg class="arrow" viewBox="0 0 46 30" aria-hidden="true"><path class="ink thin" d="M3 18 C15 8 28 22 40 13 M33 9 L41 13 L35 20" filter="url(#rough)"/></svg>
-        <div class="card"><div class="step">3</div><h3>Click the squirrel</h3><p>It is in Chrome’s toolbar. Not there? Look under the puzzle piece.</p></div>
-      </div>
-      <figure class="shot shot-main">
-        <img src="screens/welcome.png" width="1600" height="1000" loading="lazy"
-             alt="JobSquirrel’s first screen: 1. Open Chrome’s extensions. 2. Drag the JobSquirrel extension tile onto that page, or download the file. 3. Save a job.">
-      </figure>
-    </div>
-  </section>
-
-  <section id="sites">
-    <div class="wrap">
-      <h2>Works where you look</h2>
-      <p class="chips"><span>Seek</span> <span>LinkedIn</span> <span>Indeed</span> <span>Trade Me Jobs</span> <span>SEEK Grad</span> <span>Prosple</span> <span>Student Job Search</span> <span>SEEK Volunteer</span> <span>Hays</span> <span>Education Gazette</span></p>
-      <p class="lead">Any other job page works too: you get the full copy, and fill in what it doesn’t say.</p>
     </div>
   </section>
 
   <section id="journey">
     <div class="wrap">
+      <p class="eyebrow">Every status has a squirrel</p>
       <h2>From “ooh” to “I got it!”</h2>
       <div class="statuses">
         <div class="card status"><svg viewBox="10 10 190 175" class="sq " role="img" aria-label="Squirrel looking at a job ad"><g filter="url(#rough)">
@@ -361,50 +374,95 @@
 <path class="ink thin" d="M40 104 C34 104 34 96 40 97 C40 92 48 92 48 97"/>
 </g></svg><h3>Rejected</h3><p>Plenty more acorns.</p></div>
       </div>
+
     </div>
   </section>
 
-  <section id="privacy">
+  <section id="privacy" class="tinted">
+    <div class="wrap privacy">
+      <div>
+        <p class="eyebrow">Local-first</p>
+        <h2>Your job hunt stays on your computer.</h2>
+        <p class="lead">Your job hunt is your business. Your jobs are plain files in a folder you choose: we can’t see them, and we don’t want to.</p>
+        <p><a href="help.html#data">What stays on your computer, and the only times the app goes online</a></p>
+      </div>
+      <ul class="promises">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v5h8V4M7 20v-6h10v6"/></svg><div><h3>Plain files, your folder</h3><p>Each job is a folder with its details and its saved copy of the ad. Yours to back up and keep.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><div><h3>No account, no ads</h3><p>Nothing to sign up for. Nothing to sell you.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><h3>Online only when it must be</h3><p>The extension reads a job ad only when you click it. Once a day the app asks GitHub for the newest version; GitHub counts these checks and we see only the daily total. Turn it off in <b>Settings</b>.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="extension">
     <div class="wrap">
-      <h2>Rest easy.</h2>
-      <p class="lead">Your job hunt is your business. It stays on your computer: we can’t see it, and we don’t want to.</p>
-      <div class="more three">
-        <div class="card"><div class="icon" aria-hidden="true">💻</div><h3>On your computer</h3><p>Your jobs are plain files in a folder you choose.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">🙈</div><h3>No account, no ads</h3><p>Nothing to sign up for.</p></div>
-        <div class="card"><div class="icon" aria-hidden="true">🔒</div><h3>Your jobs stay with you</h3><p>The extension reads a job ad only when you click it. Once a day the app asks GitHub for the newest version; GitHub counts these checks, and we see only the daily total. You can turn it off in <b>Settings</b>.</p></div>
+      <p class="eyebrow">Set up in a minute</p>
+      <h2>Add the extension to Chrome: one drag.</h2>
+      <p class="lead">The app shows you how on its first screen, and its copy of the extension updates itself. No app at hand? Download the extension and drag the file in.</p>
+      <div class="setup">
+        <ol class="steps">
+          <li><h3>Open Chrome’s extensions</h3><p>Click <b>⋮</b> (top right) → <b>Extensions</b> → <b>Manage Extensions</b>. Turn on <b>Developer mode</b>, top right, and leave it on.</p></li>
+          <li><h3>Drag it in</h3><p>Drag the <b>JobSquirrel extension</b> tile from the app onto that page. Or drag the downloaded file from your Downloads folder; no need to unzip.</p></li>
+          <li><h3>Click the squirrel</h3><p>It is in Chrome’s toolbar on any job ad. Not there? Look under the puzzle piece.</p></li>
+        </ol>
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-welcome-dark.webp" type="image/webp"><img src="media/mac-welcome.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="JobSquirrel’s first screen: 1. Open Chrome’s extensions. 2. Drag the JobSquirrel extension tile onto that page, or download the file. 3. Save a job."></picture><figcaption>The app’s first screen walks you through it.</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section id="try">
+  <section id="download" class="download">
     <div class="wrap">
-      <h2>Ready to try JobSquirrel?</h2>
-      <p class="lead">It’s free, and in beta. Something broken, confusing or missing? Tell us, and a person reads it.</p>
-      <div class="get">
-        <div class="card"><div class="step">1</div><h3>The app</h3><p>Keeps your job library on your computer.</p>
-          <a class="btn primary" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
-          <p class="other">All systems: <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Mac</a> · <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe">Windows</a> · Linux <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb">.deb</a> or <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage">AppImage</a></p></div>
-        <svg class="plus" viewBox="0 0 30 30" aria-hidden="true"><path class="ink" d="M15 4 C14 12 16 19 15 26 M4 15 C12 14 19 16 26 15" filter="url(#rough)"/></svg>
-        <div class="card"><div class="step">2</div><h3>The Chrome extension</h3><p>Saves the job ad you are reading into the app.</p>
-          <a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip">Download the extension</a>
-          <p class="other"><a href="#extension">How to add it</a>. The app shows you too.</p></div>
+      <p class="eyebrow">Download</p>
+      <h2>Get JobSquirrel. It’s free during the beta.</h2>
+      <p class="lead">Install the app for your system, then add the Chrome extension. Every release, with checksums, is on <a href="https://github.com/foxnz/landfern/releases/latest">our download page</a>.</p>
+      <div class="downloads" id="downloads">
+        <div class="dl-card">
+          <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1 19h22"/></svg><h3>macOS</h3></div>
+          <p>macOS 14 or later. One download for Apple silicon and Intel Macs.</p>
+          <a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download .dmg</a>
+        </div>
+        <div class="dl-card">
+          <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><h3>Windows</h3></div>
+          <p>Windows 10 or 11, 64-bit. Not signed yet: <a href="#windows-warning">if Windows warns you</a>.</p>
+          <a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe">Download .exe</a>
+        </div>
+        <div class="dl-card">
+          <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 9l3 3-3 3M11 15h6"/></svg><h3>Linux</h3></div>
+          <p>64-bit Intel or AMD. .deb for Ubuntu, Debian and Mint; AppImage for others (<a href="help.html#install">which one?</a>).</p>
+          <div class="btn-row"><a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb">.deb</a><a class="btn" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage">AppImage</a></div>
+        </div>
+        <div class="dl-card ext">
+          <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h3a2 2 0 0 1 4 0v0h3v5a2 2 0 0 1 0 4v6h-5a2 2 0 0 0-4 0H5v-6a2 2 0 0 0 0-4V3z"/></svg><h3>Chrome extension</h3></div>
+          <p>Saves the job ad you are reading into the app. You need it as well as the app.</p>
+          <a class="btn primary" href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip">Download .zip</a>
+        </div>
       </div>
-      <p class="small">You need both: the extension saves into the app.</p>
-        <div class="cta left"><a class="btn ghost" href="contact.html">Send feedback</a></div>
-        <p class="small">Linux (x64): .deb for Ubuntu, Debian and Mint, AppImage for others (<a href="help.html#install">which one?</a>)</p>
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap">
+      <p class="eyebrow">FAQ</p>
       <h2>Questions</h2>
       <details>
         <summary>What do I need?</summary>
         <p>Two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak.</p>
       </details>
       <details>
-        <summary>Windows warns me about the download</summary>
-        <p id="windows-warning">The Windows version is not signed yet. Click <b>More info</b>, then <b>Run anyway</b>. If there is no <b>Run anyway</b>, it can’t be installed on that PC yet. Download it only from this website or our <a href="https://github.com/foxnz/landfern/releases/latest">download page</a>.</p>
+        <summary>Is it free?</summary>
+        <p>Yes, during the beta. There is no account and no ads.</p>
+      </details>
+      <details>
+        <summary>Where are my jobs kept?</summary>
+        <p>In a library folder on your computer that you choose when you first open the app, as plain files: one folder per job, with its details and the saved copy of the ad. <b>Export Backup…</b> puts the whole library in one zip file. More in <a href="help.html#data">Your data</a>.</p>
+      </details>
+      <details>
+        <summary>Which job sites work?</summary>
+        <p>JobSquirrel fills in the details on Seek, LinkedIn, Trade Me Jobs, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette. On any other job page it keeps a full copy and fills in at least the title; you add the rest. <a href="help.html#sites">Supported sites</a></p>
+      </details>
+      <details>
+        <summary id="windows-warning">Windows warns me about the download</summary>
+        <p>The Windows version is not signed yet. Click <b>More info</b>, then <b>Run anyway</b>. If there is no <b>Run anyway</b>, it can’t be installed on that PC yet. Download it only from this website or our <a href="https://github.com/foxnz/landfern/releases/latest">download page</a>.</p>
       </details>
       <details>
         <summary>Linux: the .deb or the AppImage?</summary>
@@ -420,17 +478,56 @@
       </details>
     </div>
   </section>
+
+  <section id="try" class="closer">
+    <div class="wrap">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter></svg>
+<svg viewBox="10 10 190 175" class="sq hero-sq" role="img" aria-label="A hand-drawn squirrel holding a job ad. Click it to drop an acorn."><g filter="url(#rough)">
+<g class="tailg"><path class="tail" transform="translate(2.5 2)" d="M118 166 C176 166 194 110 178 74 C164 42 124 28 110 52 C102 67 117 78 132 72 C152 66 158 100 148 126 C140 146 126 152 112 151 Z"/><path class="ink" d="M118 166 C176 166 194 110 178 74 C164 42 124 28 110 52 C102 67 117 78 132 72 C152 66 158 100 148 126 C140 146 126 152 112 151"/>
+<path class="ink thin" d="M163 70 C172 90 170 118 158 140 M150 50 C158 54 164 60 168 68 M126 45 C132 42 140 43 146 46"/></g>
+<g transform="translate(2.5 2)"><path class="fur" d="M68 172 C58 140 68 106 94 101 C122 98 132 132 126 172 Z"/><path class="fur" d="M56 93 C50 80 59 61 80 60 C99 60 107 75 105 89 C103 103 90 109 78 107 C67 106 61 101 56 93 Z"/><path class="fur" d="M83 63 L88 42 L97 65 Z"/><path class="belly" d="M82 170 C77 146 83 122 99 120 C112 122 114 146 110 170 Z"/></g>
+<path class="ink" d="M68 172 C58 140 68 106 94 101 C122 98 132 132 126 172"/><path class="ink" d="M56 93 C50 80 59 61 80 60 C99 60 107 75 105 89 C103 103 90 109 78 107 C67 106 61 101 56 93 Z"/>
+<path class="ink" d="M83 63 L88 42 L97 65 M88 42 L86 36 M88 42 L92 37"/>
+<path class="ink thin" d="M88 140 C86 152 87 162 90 170 M104 138 C107 150 107 160 104 170"/>
+<ellipse class="cheek" cx="85" cy="93" rx="6" ry="4"/>
+<g class="eye"><circle class="dot" cx="74" cy="80" r="4"/><circle class="shine" cx="75.5" cy="78.5" r="1.3"/></g>
+<circle class="dot" cx="55" cy="90" r="2.8"/>
+<path class="ink thin" d="M60 97 C63 100 67 100 69 98"/>
+<path class="paper" d="M50 110 L82 106 L86 150 L54 154 Z"/>
+<path class="pink" d="M50 110 L82 106 L86 150 L54 154 Z"/>
+<text class="hand" x="56" y="124" font-size="10" transform="rotate(-7 66 124)">JOB</text>
+<path class="pink thin" d="M57 132 L79 129 M58 139 L80 136 M59 146 L74 144"/><path class="ink thin" d="M76 122 C82 120 85 126 80 129 M77 136 C83 135 85 141 79 143"/>
+<path class="ink" d="M64 173 C70 167 84 167 90 173 M106 173 C112 167 126 167 132 173"/>
+<path class="ink thin" d="M20 176 C70 172 140 179 192 175"/>
+<g class="drop"><ellipse class="nut" cx="150" cy="44" rx="7" ry="9"/><path class="cap" d="M142 39 C142 31 158 31 158 39 Z"/>
+<ellipse class="ink thin" cx="150" cy="44" rx="7" ry="9"/><path class="ink thin" d="M142 39 C142 31 158 31 158 39 Z"/></g>
+</g></svg>
+
+      <h2>Ready to try JobSquirrel?</h2>
+      <p class="lead">It’s free, and in beta. Something broken, confusing or missing? Tell us, and a person reads it.</p>
+      <div class="cta">
+        <a class="btn primary big" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
+        <a class="btn big" href="#download">All downloads</a>
+        <a class="btn big ghost" href="contact.html">Send feedback</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>JobSquirrel · Made in New Zealand, which has no wild squirrels. Now it has one.</span>
-    <span><a href="contact.html">Contact</a> · <a href="https://github.com/foxnz/landfern">GitHub</a></span>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="squirrel.svg" alt="" width="32" height="27"> JobSquirrel</a>
+      <p>Your personal job hunting dashboard. Made in New Zealand, which has no wild squirrels. Now it has one.</p>
+    </div>
+    <div><h4>Product</h4><a href="#features">Features</a><a href="#extension">Chrome extension</a><a href="#download">Download</a><a href="https://github.com/foxnz/landfern/releases">Release notes</a></div>
+    <div><h4>Help</h4><a href="help.html">Help</a><a href="help.html#keys">Keyboard shortcuts</a><a href="help.html#trouble">Something wrong?</a><a href="contact.html">Contact</a></div>
+    <div><h4>Project</h4><a href="#privacy">Privacy</a><a href="https://github.com/foxnz/landfern">GitHub</a></div>
   </div>
 </footer>
 
 <script>
-  // Zotero-style: the app's big button is for the system you are on; all systems stay listed under it.
+  // The app's big buttons are for the system you are on; every system stays listed under Download.
   const sys = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "").toLowerCase();
   const app = sys.startsWith("win") ? ["JobSquirrel-Setup.exe", "Download for Windows"]
     : sys.includes("linux") && !/android/i.test(navigator.userAgent) ? ["JobSquirrel-amd64.deb", "Download for Linux (.deb)"] : null;
@@ -460,7 +557,7 @@
     });
   });
 
-  // Click the hero squirrel: an acorn drops. Skipped for people who turned off motion.
+  // Click the squirrel: an acorn drops. Skipped for people who turned off motion.
   const hero = document.querySelector(".hero-sq");
   const drop = hero && hero.querySelector(".drop");
   if (drop && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
