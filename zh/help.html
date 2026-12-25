@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobSquirrel 使用帮助</title>
+<meta name="description" content="如何安装 JobSquirrel，从 Seek、Trade Me Jobs、LinkedIn、Indeed 等新西兰招聘网站保存招聘广告，并跟踪你的申请。">
+<link rel="canonical" href="https://jobsquirrel.nz/zh/help.html">
+<link rel="alternate" hreflang="en" href="https://jobsquirrel.nz/help.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jobsquirrel.nz/zh/help.html">
+<link rel="icon" href="../squirrel.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .help { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 40px; padding: 16px 0 48px; }
+  .toc { position: sticky; top: 16px; align-self: start; font-size: .95rem; }
+  .toc h2 { font-size: 1.4rem; margin: 0 0 .4em; }
+  .toc ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+  .toc a { color: var(--muted); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  .doc { min-width: 0; max-width: 44rem; }
+  .doc > h1 { font-size: clamp(2.2rem, 6vw, 3rem); margin: 0 0 .1em; }
+  .doc > .lead { color: var(--muted); margin: 0 0 8px; }
+  .doc section { padding: 32px 0 8px; }
+  .doc section h2 { font-size: 1.9rem; }
+  .doc h3 { font-size: 1.35rem; margin: 1.2em 0 .2em; }
+  .doc ol.do { padding-left: 1.3em; }
+  .doc ol.do li { margin: .35em 0; }
+  .doc ol.do li::marker { color: var(--accent); font-family: var(--hand); font-size: 1.15em; }
+  .tip { background: var(--card); border-left: 4px solid #d07a32; border-radius: 6px; padding: 10px 14px; margin: 14px 0; color: var(--muted); }
+  .tip b { color: var(--fg); }
+  kbd { font: .85em/1 ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 2px 6px; background: var(--card); color: var(--fg); white-space: nowrap; }
+  .keys { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  .keys td { padding: 8px 6px; border-bottom: 1px dashed var(--line); vertical-align: top; }
+  .keys td:first-child, .keys td:nth-child(2) { width: 10rem; }
+  .keys th { text-align: left; font-weight: 600; padding: 4px 6px; color: var(--muted); }
+  @media (max-width: 600px) { .keys td:first-child, .keys td:nth-child(2) { width: auto; } .keys td { padding: 8px 4px; } .keys kbd { padding: 0 3px; } }
+  .status-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .status-list i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
+  @media (max-width: 760px) {
+    .help { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .toc { position: static; }
+    .toc ol { flex-direction: row; flex-wrap: wrap; gap: 6px 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><img src="../squirrel.svg" alt="" width="40" height="33"> JobSquirrel</a>
+    <nav aria-label="主菜单">
+      <a href="index.html#features">功能</a>
+      <a href="index.html#download">下载</a>
+      <a href="index.html#faq">常见问题</a>
+      <a href="help.html" aria-current="page">帮助</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+    <a class="lang" href="../help.html" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+  </header>
+
+  <div class="help">
+    <aside class="toc" aria-label="本页内容">
+      <h2>本页内容</h2>
+      <ol>
+        <li><a href="#install">安装</a></li>
+        <li><a href="#save">保存岗位</a></li>
+        <li><a href="#find">查找岗位</a></li>
+        <li><a href="#track">跟踪进度</a></li>
+        <li><a href="#chat">和你的 AI 聊天</a></li>
+        <li><a href="#folders">文件夹和岗位库</a></li>
+        <li><a href="#web">浏览器版</a></li>
+        <li><a href="#data">你的数据</a></li>
+        <li><a href="#trouble">遇到问题？</a></li>
+        <li><a href="#keys">键盘快捷键</a></li>
+      </ol>
+    </aside>
+
+    <main class="doc">
+      <h1>JobSquirrel 使用方法</h1>
+      <p class="lead">JobSquirrel 有两部分：电脑上的软件保存你的岗位，Chrome 扩展把招聘广告存进软件。本页教你装好两者并在日常使用。不想装软件？也可以<a href="#web">在浏览器里用</a>。软件界面是英文，所以下面的按钮和菜单都写英文原名。</p>
+      <p>在 Windows 和 Linux 上，菜单在窗口左上角的 <b>☰</b> 里，按 <kbd>Alt</kbd> 或 <kbd>F10</kbd> 也能打开。</p>
+
+      <section id="install">
+        <h2>安装</h2>
+        <p>JobSquirrel 有两部分，两个都要装：<b>软件</b>把岗位库放在你的电脑上，<b>Chrome 扩展</b>把招聘广告存进去。</p>
+        <h3>1. 软件</h3>
+        <ol class="do">
+          <li>下载 JobSquirrel：<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg"><b>Mac 版</b></a>（macOS 14 或更新）、<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe"><b>Windows 版</b></a>（10 或 11，64 位），或 Linux 版（64 位 Intel 或 AMD）：Ubuntu、Debian 和 Linux Mint 用 <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb"><b>.deb</b></a>，其他发行版用 <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage"><b>AppImage</b></a>。</li>
+          <li>Mac：打开下载的文件，把 JobSquirrel 拖进<b>应用程序</b>文件夹。Windows：打开下载的文件；如果 Windows 发出警告，点<b>更多信息</b>，再点<b>仍要运行</b>。Linux：打开 .deb 安装，或在下载文件夹里运行 <kbd>sudo apt install ./JobSquirrel-amd64.deb</kbd>。在其他发行版上，把 AppImage 设为可执行（<b>属性</b> → <b>允许作为程序执行</b>）再打开。Ubuntu 24.04 及更新版本请用 .deb：它会设好 JobSquirrel 需要的安全沙盒，而 Ubuntu 不给 AppImage 这个沙盒。如果在那里打开 AppImage，JobSquirrel 会说明原因并提供 .deb。Chrome 请从 <a href="https://www.google.com/chrome/">google.com/chrome</a> 安装：以 Snap 或 Flatpak 安装的 Chrome 或 Chromium 连不上软件。Ubuntu 自带的 Chromium 就是 Snap。</li>
+          <li>第一次打开时，JobSquirrel 显示开始页。点 <b>Create</b>，再点一次 <b>Create</b>，就会在你的个人文件夹里建一个叫 <b>Saved-Jobs</b> 的岗位库；你可以换个名字，或用 <b>Browse…</b> 选别的位置。你的岗位就存在那里。如果个人文件夹里已有 <b>Saved-Jobs</b> 岗位库，开始页会列出它，点一下就打开。岗位库在别处？点 <b>Open</b>，选它的文件夹。</li>
+          <li>移动过岗位库，或把它放在移动硬盘上？JobSquirrel 找不到它时，开始页会列出它，旁边有 <b>Locate…</b>；放在移动硬盘上的岗位库，接上硬盘就会自己打开。</li>
+        </ol>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="../screens/start-page-dark.png"><img class="shot" src="../screens/start-page.png" width="1000" height="625" loading="lazy" alt="开始页：New library 旁有 Create，Open library 旁有 Open。"></picture>
+        <div class="tip">请只从官方下载页面或本网站的链接下载 JobSquirrel。需要的话，可以核对每个版本列出的校验值。</div>
+
+        <h3>2. Chrome 扩展</h3>
+        <ol class="do">
+          <li>在 JobSquirrel 的第一个画面点 <b>Open Extensions</b>（Windows 上点 <b>Open Chrome</b>，再点 <b>⋮</b> → <b>扩展程序</b> → <b>管理扩展程序</b>；Linux 上点 <b>Copy Address</b>，粘贴到 Chrome 的地址栏），或在 Chrome 里输入 <kbd>chrome://extensions</kbd>。打开右上角的<b>开发者模式</b>，并让它一直开着：关掉后 Chrome 会停用扩展。</li>
+          <li>把 JobSquirrel 第一个画面上的 <b>JobSquirrel extension</b> 方块拖到那个页面上。<b>Help → Get the Extension…</b> 里也有这个方块（Windows 和 Linux 上先点 <b>☰</b>，再点 <b>Help</b>）。这样装的扩展会自己更新。拖不了？<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip"><b>下载扩展</b></a>，把下载的文件拖进去，不用解压。连上之后，JobSquirrel 的第一个画面会显示一个勾。</li>
+          <li>松鼠在 Chrome 的工具栏上。没看到？点拼图图标，把 <b>JobSquirrel</b> 固定住。</li>
+        </ol>
+        <p><b>不小心删掉了？</b>在 JobSquirrel 里选 <b>Help → Get the Extension…</b>，或 Settings 里的 <b>Add to Chrome…</b>，再把方块拖进去（或下载）。存下的岗位不受影响。</p>
+        <p><b>有新版本？</b>如果是从软件里拖方块装的，它会自己更新。如果装的是下载的文件，请下载新的，再拖进去一次。</p>
+
+        <h3 id="updates">软件的新版本</h3>
+        <p>JobSquirrel 每天检查一次新版本，你也可以随时选 <b>Check for Updates…</b>（Mac 上在 JobSquirrel 菜单里；Windows 和 Linux 上点 <b>☰</b>，再点 <b>Help</b>）。有新版本时，窗口角上会出现一张卡片，说明有什么新内容。点 <b>Update</b>：JobSquirrel 从 GitHub 下载，并核对它确实来自我们。下载时可以点 <b>–</b> 把卡片收起来；底部的状态栏会继续显示进度，点一下卡片就回来。在 Mac 上，退出软件时就会安装，或点 <b>Restart Now</b>。在 Windows 上点 <b>Restart to Update</b>；在 Linux 上点 <b>Restart</b>，用 .deb 安装的会先要你输入密码。你的岗位不会改动。</p>
+        <p>在 Mac 上，<b>Settings</b> 里的 <b>Updates</b> 一组显示更新进度，还有 <b>Check Now</b>；版本号在 JobSquirrel 菜单的 <b>About JobSquirrel</b> 里。屏幕较小时，在 Settings 里往下滚动就能看到每一组。在 Windows 和 Linux 上，这些在 <b>Settings</b> 最下面的 <b>About</b> 里，版本号也在那里。那里有两个开关：<b>Check for updates automatically</b> 默认打开；<b>Download updates automatically</b> 默认关闭，由你打开（Linux 的 .deb 没有这一项）。</p>
+
+        <h3 id="uninstall">卸载</h3>
+        <p>你的岗位会一直留在岗位库文件夹里，直到你自己删除。</p>
+        <ol class="do">
+          <li>在 Mac 或 Linux 上，先在 Settings 里关掉 <b>Open JobSquirrel when I log in</b>。在 Mac 上，再退出 JobSquirrel，把它从<b>应用程序</b>拖到废纸篓。在 Windows 上，到<b>设置 → 应用</b>里卸载；这也会取消登录时自动打开，并删除它和 Chrome 的连接。在 Linux 上，用软件中心或 <kbd>sudo apt remove jobsquirrel</kbd> 删除 .deb，或直接删掉 AppImage。</li>
+          <li>在 Chrome 里打开 <kbd>chrome://extensions</kbd>，移除扩展。</li>
+          <li>如果用 AI 聊过天，给它的副本在个人文件夹的 <b>Saved-Jobs-Chats</b> 里；不需要了就删掉。</li>
+          <li>在 Mac 上，如果设置也想删掉，请删除个人文件夹里的 <b>Saved-Jobs-Extension</b>、“资源库”里的 <b>Application Support/JobSquirrel</b> 和 <b>Logs/JobSquirrel</b>，以及 <b>Library/Application Support/Google/Chrome/NativeMessagingHosts</b> 里 Chrome 的连接文件 <b>nz.hireme.link.json</b>。</li>
+          <li>在 Linux 上，如果设置也想删掉，请删除个人文件夹里的这些文件夹：<b>Saved-Jobs-Extension</b>、<b>.config/JobSquirrel</b> 和 <b>.local/state/JobSquirrel</b>，以及 <b>.config/google-chrome/NativeMessagingHosts</b> 里的 <b>nz.hireme.link.json</b>。</li>
+          <li>在 Windows 上，如果设置也想删掉，请删除个人文件夹里的 <b>Saved-Jobs-Extension</b> 和 <b>%LOCALAPPDATA%</b> 里的 <b>JobSquirrel</b> 文件夹。</li>
+        </ol>
+      </section>
+
+      <section id="save">
+        <h2>保存岗位</h2>
+        <ol class="do">
+          <li>确认 JobSquirrel 软件开着。</li>
+          <li>在 Seek、Trade Me Jobs、LinkedIn、Indeed、毕业生或志愿者网站，或公司自己的招聘页面上打开一则广告。</li>
+          <li>点一下 Chrome 工具栏上的松鼠。JobSquirrel 马上保存这个岗位：从页面读取职位、公司、地点等信息。弹窗会显示 <b>Saved to JobSquirrel</b>。</li>
+          <li>需要的话，在弹窗里选 <b>Folder</b>（文件夹）和 <b>Status</b>（状态），或加 <b>Tags</b>（标签）。每次改动都会马上保存。</li>
+        </ol>
+        <p>JobSquirrel 会在你的电脑上保存整则广告的副本，网站把它下架以后你仍然能看。</p>
+
+        <h3 id="sites">支持的网站</h3>
+        <p>在这些网站上，JobSquirrel 会自动填好岗位信息：</p>
+        <ul>
+          <li><b>招聘网站：</b>Seek（新西兰和澳大利亚）、Trade Me Jobs、LinkedIn、Indeed</li>
+          <li><b>毕业生岗位：</b>SEEK Grad、Prosple、Student Job Search（登录后才能看到全部信息）</li>
+          <li><b>志愿者岗位：</b>SEEK Volunteer，以及 Volunteering Auckland 等地区志愿者中心（填好岗位名称）</li>
+          <li><b>行业和雇主网站：</b>Education Gazette、Hays，以及用通用标准格式描述岗位的雇主招聘页面</li>
+        </ul>
+        <p>其他招聘页面也能用：JobSquirrel 会保存页面副本，并填好页面提供的信息，至少有职位名称。其余的用 <b>Select</b> 选取或自己输入。以后的版本会支持更多网站。</p>
+
+        <h3>信息缺少或不对时</h3>
+        <p>JobSquirrel 没找到某项信息时，弹窗会说明，例如“Not found on the page: salary.”（页面上没有找到薪资）。点 <b>Add</b>，或点 <b>Edit details ▾</b> 查看全部信息。在框里输入，或点旁边的 <b>Select</b>，在招聘页面上选中那段文字，再点 <b>Use selection</b>。弹窗会带着填好的内容回来，并标上“selected by hand”（手动选取）。如果弹窗没有自己回来，再点一下松鼠。改动会随时保存。</p>
+
+        <h3>“在 Chrome 里点一次允许，就能保存”</h3>
+        <p>广告副本会保留图片和排版。为此，Chrome 需要你同意一次。第一次保存时，弹窗会问你：点 <b>Continue</b>，再在 Chrome 自己的提示里点<b>允许</b>，岗位就存好了。点 <b>Save text only this time</b> 则只保存这则广告的文字，下次还会再问。JobSquirrel 只读取你正在看的页面，而且只在你点松鼠时读取；只有你打开了 <b>Show which jobs I've saved on Seek search results</b>，它才会读取 Seek 的搜索结果。</p>
+
+        <h3>扩展的设置</h3>
+        <p>右键点松鼠，选<b>选项</b>。在 <b>Copies of job ads</b> 下，选 <b>Keep pictures and layout</b>（保留图片和排版）或 <b>Keep text only</b>（只保留文字）。只保留文字时，Chrome 不会再要求同意。你还可以打开 <b>Show which jobs I've saved on Seek search results</b>：你存过的每个岗位旁会出现一个带状态的 JobSquirrel 小标签。它默认是关的。</p>
+
+        <h3>已经存过？</h3>
+        <p>在存过的广告上点松鼠，JobSquirrel 不会再存一份。弹窗会告诉你是什么时候存的，你可以在那里改文件夹、状态或标签，比如刚投完简历时。点 <b>Show in App</b> 跳到这个岗位。如果它在回收站里，弹窗会显示 <b>In your Trash</b>；点 <b>Restore</b> 恢复。</p>
+      </section>
+
+      <section id="find">
+        <h2>查找岗位</h2>
+        <p>窗口分三部分：左边是侧栏，中间是岗位，右边是所选岗位的详情。</p>
+        <h3>侧栏</h3>
+        <p><b>All Jobs</b> 显示全部岗位，<b>Unfiled</b> 显示没有放进文件夹的岗位。下面是你的文件夹、标签和存下的筛选（有了才显示），还有回收站。还没有文件夹时，<b>Folders</b> 下显示 <b>New Folder…</b>。点任何一项，就只看那些岗位。在 <b>Documents</b> 下，<b>CVs</b>（简历）和 <b>Cover letters</b>（求职信）列出你添加的每个文件，以及用过它的岗位。</p>
+        <h3>筛选</h3>
+        <p>在列表上方点 <b>Status</b>、<b>Company</b>、<b>Location</b>、<b>Folder</b>、<b>Tag</b> 或 <b>Source</b>，勾选想看的。每个选项旁会显示有多少个岗位符合。同一个筛选里勾两项，符合任一项的都会显示；用两个筛选，只显示两边都符合的。点 <b>Clear</b> 看回全部岗位。点岗位详情里的公司或地点，可以看那里的所有岗位。</p>
+        <p>一组筛选经常用时，点 <b>Save Filter…</b> 给它起个名字，它就会出现在侧栏里。</p>
+        <img class="shot" src="../screens/search-filter.gif" width="1000" height="625" loading="lazy" alt="在搜索框输入 developer，再在 Status 筛选里选 Applied，只剩下两个符合的岗位。">
+        <h3>看板、表格和列表</h3>
+        <p><b>Board</b>（看板）每个状态一列，一眼看清每个申请到了哪一步。点列标题上的箭头可以把它折成窄条，点窄条再打开；<b>Rejected</b> 一开始就是折起的。<b>Table</b>（表格）像电子表格一样显示全部信息，点列标题就按它排序。<b>List</b>（列表）把岗位一个接一个列出来。<b>Sort</b> 改变顺序。JobSquirrel 会记住你上次用的是哪一种。</p>
+        <p>窗口左上角和右上角的两个按钮，用来显示或隐藏侧栏和详情。</p>
+        <p>底部的状态栏显示列表里有多少个岗位，以及更新的进度。用 <b>View → Hide Status Bar</b> 隐藏它（Windows 和 Linux 上是 <b>View → Status Bar</b>）。</p>
+        <h3>搜索</h3>
+        <p>在 <b>Search jobs</b> 里输入，按职位、公司、地点、标签或文件夹查找。按 <kbd>⌘</kbd> <kbd>K</kbd>（Windows 和 Linux 上按 <kbd>Ctrl</kbd> <kbd>K</kbd>），按职位或公司直接跳到一个岗位。</p>
+      </section>
+
+      <section id="track">
+        <h2>跟踪申请进度</h2>
+        <p>每个岗位都有一个状态：</p>
+        <ul class="status-list">
+          <li><i style="background:#8a8a8a"></i><b>Saved</b>（已保存）：新存的岗位先到这里。</li>
+          <li><i style="background:#7b4fc9"></i><b>Interested</b>（感兴趣）：你想申请。</li>
+          <li><i style="background:#2f6fd1"></i><b>Applied</b>（已申请）：你已经投了。</li>
+          <li><i style="background:#a5571a"></i><b>Interview</b>（面试）：对方想和你谈谈。</li>
+          <li><i style="background:#2e8b57"></i><b>Offer</b>（录用）：对方给了你这份工作。</li>
+          <li><i style="background:#b3b3b3"></i><b>Rejected</b>（未录用）：这次没成。</li>
+        </ul>
+        <p>可以用详情右上角的状态菜单、弹窗，或在看板上把卡片拖到另一列来改状态。把岗位移到 <b>Applied</b> 时，如果还没有申请日期，JobSquirrel 会填上今天。</p>
+        <img class="shot" src="../screens/organise.gif" width="1000" height="625" loading="lazy" alt="把卡片从 Applied 列拖到 Interview 列，岗位的状态就跟着变。">
+        <h3>给岗位添加更多内容</h3>
+        <p>点职位、公司、薪资等任何一项信息就能修改。用 <b>+ Add CV</b> 和 <b>+ Add Cover Letter</b> 加上你投的简历和求职信。底部的 <b>Add</b> 一行可以加申请日期、跟进、笔记、标签，或用 <b>+ Custom field…</b> 加你自己的栏目。</p>
+        <h3>把文件和岗位放在一起</h3>
+        <p>在岗位详情里点 <b>+ Add Files…</b>，或把文件拖到列表、看板或详情里的岗位上，再选它是什么：这个岗位的简历、求职信，还是普通文件。点文件就能打开；右键点它可以改名或移到回收站。</p>
+        <p>在列表里，点岗位旁的三角，或按 <kbd>→</kbd>，就能看到它存下的页面、简历、求职信和文件。双击打开。</p>
+        <h3>提醒</h3>
+        <p>给岗位设一个跟进日期，JobSquirrel 会在那天早上 9 点，或你选的时间提醒你。状态还是 Saved 或 Interested、又有截止日期的岗位，截止前 3 天和截止当天也会提醒。右上角的铃铛列出过去一周的提醒；点一条就打开那个岗位。</p>
+        <p>JobSquirrel 运行时就会提醒，窗口关着也可以。错过的提醒会在你下次打开时显示。想让它每天都运行，就在 Settings 里打开 <b>Open JobSquirrel when I log in</b>（Windows 上是 <b>when I sign in</b>）。</p>
+        <h3>存下的页面</h3>
+        <p><b>Saved Page</b> 页显示你保存时的广告副本。<b>Open Original</b> 在浏览器里打开原广告（如果还在）。<b>Open Larger</b> 在单独的大窗口里显示副本。</p>
+      </section>
+
+      <section id="chat">
+        <h2>用你自己的 AI 聊岗位</h2>
+        <p>用你已经在用的 AI 帮忙准备申请：写求职信、出面试题，或分析雇主真正看重什么。JobSquirrel 支持 <b>Claude Code</b>（需要 Claude Pro 或 Max 套餐）和 <b>Codex</b>（需要 ChatGPT 套餐）。用的是你自己的账号；JobSquirrel 不卖 AI。</p>
+        <ol class="do">
+          <li>右键点一个岗位，选 <b>Chat About This Job</b>；或选中岗位，点右上角的 <b>Agent</b> 按钮。</li>
+          <li>Agent 页列出每个 AI，并显示你是否已登录。点 <b>Open Chat</b> 开始，点 <b>Continue</b> 接着上次关于这个岗位的聊天，或点 <b>Sign In</b> 登录。电脑上还没有某个 AI 时，<b>How to Install</b> 会打开它官方的安装说明。</li>
+          <li>第一次使用时，JobSquirrel 会告诉你 AI 将得到哪些内容，并征求你同意。然后聊天会在软件里的终端中打开。</li>
+        </ol>
+        <p>AI 在一个文件夹里工作，里面有这个岗位的副本：广告、你的笔记，以及和它连起来的简历和求职信。想让每次聊天都带上某份简历或求职信，就在侧栏的 <b>CVs</b> 或 <b>Cover letters</b> 里勾选它旁边的 <b>In every chat</b>。其他岗位不会给它。</p>
+        <p>AI 还会得到一份 JobSquirrel 的简短说明。问它怎么删除岗位或设提醒，它会告诉你软件里的步骤，用的是你系统上的快捷键。</p>
+        <p>AI 做的文件在聊天上方的文件夹按钮里；有新文件时会出现一个小点。可以打开文件，或选 <b>Use as This Job’s CV</b> 或 <b>Use as This Job’s Cover Letter</b>。每个聊天是一个标签页：双击名字可以改名，右键点它可以选 <b>Choose Model…</b>。</p>
+        <div class="tip">JobSquirrel 自己不发送任何内容。你问的内容会以你自己的账号发给 Anthropic（Claude Code）或 OpenAI（Codex），和你在别处使用它们时一样。</div>
+      </section>
+
+      <section id="folders">
+        <h2>文件夹和岗位库</h2>
+        <h3>文件夹</h3>
+        <p>把鼠标移到侧栏上，点 <b>Folders</b> 旁的 <b>+</b>，或选 <b>File → New Folder</b>。输入名字，按 Return（Windows 和 Linux 上按 Enter）。可以从岗位详情、用 <b>Job → Move to Folder</b>，或把岗位拖到侧栏的文件夹上，把它放进文件夹。一个岗位只在一个文件夹里；要归到多处时，请用标签。</p>
+        <p>右键点文件夹，会看到 <b>Rename</b>、<b>Delete…</b> 和 <b>New Folder</b>。双击文件夹也能改名。删除文件夹时，里面的岗位会移到 Unfiled，不会被删除。右键点标签或存下的筛选，选 <b>Delete…</b> 可以删除它。</p>
+        <h3>岗位库</h3>
+        <p>岗位库是你电脑上的一个文件夹，放着一组岗位，比如每次求职用一个。点左下角的岗位库名字，可以切换、新建，或打开放在别处的岗位库。</p>
+        <p>如果选的文件夹不是空的、也不是 JobSquirrel 岗位库，或输入的名字不能用，JobSquirrel 会在警告标志旁说明原因。开始页、岗位库列表和 Settings 里都是这样。</p>
+        <p>岗位库被移走，或在没接上的移动硬盘上时，JobSquirrel 会说找不到它。点 <b>Locate…</b> 指出它现在的位置，或接上硬盘，它会自己打开。岗位库里的内容不会改动。</p>
+        <p>如果岗位库在 iCloud Drive、Dropbox 或 OneDrive 里，在另一台电脑上的改动会在 JobSquirrel 开着时显示到这里；两台电脑改了同一岗位的不同信息时，两边的改动都会保留。</p>
+      </section>
+
+      <section id="web">
+        <h2>浏览器版</h2>
+        <p>在电脑、手机或平板上打开 <a href="https://app.jobsquirrel.nz/">app.jobsquirrel.nz</a>。窗口和软件里的一样，岗位存在我们服务器上你的账号里。</p>
+        <h3>注册账号</h3>
+        <p>点 <b>Continue with Google</b>。或点 <b>Create an account</b>，填邮箱和密码，再输入我们发到邮箱的 6 位验证码。忘了密码？点同一页上的 <b>Forgot your password?</b>，用验证码设一个新的。</p>
+        <h3>添加岗位</h3>
+        <ul>
+          <li>点右上角的 <b>+</b>，填写岗位。把广告的文字粘贴到 <b>Description</b> 里，这样广告下架后你仍然留着。</li>
+          <li>从桌面版搬过来：在 <b>Settings</b> 里点 <b>Import Library…</b>，选你的 <b>Saved-Jobs</b> 文件夹。账号里还没有内容时才能这样做，会带上岗位、存下的广告和文档。电脑上的岗位保持不变。如果岗位库上次是用 0.1.6 打开的，标为 Interested 的岗位会变成 <b>Saved</b>。</li>
+        </ul>
+        <h3>和桌面版有什么不同</h3>
+        <ul>
+          <li>Chrome 扩展只存到桌面版，不会存到你的账号里。</li>
+          <li>提醒在铃铛里等你，不会在电脑上弹出来。</li>
+          <li>和 AI 聊天，以及多个岗位库，只有桌面版有。</li>
+          <li>两边各存一份：在一边改了，另一边不会跟着变。想在桌面版里看浏览器版的岗位，请用下面的 <b>Export…</b>。</li>
+          <li>一个账号最多 600 MB，单个文件最大 50 MB。<b>Settings</b> 里显示用了多少。</li>
+        </ul>
+        <h3>带走或删除</h3>
+        <p>在 <b>Settings</b> 里点 <b>Export…</b>，把整个岗位库下载成一个 zip 文件。解压后，桌面版（0.1.7 或更新）可以把里面的文件夹作为岗位库打开。</p>
+        <p><b>Delete Account</b> 会删除你的账号和文件。<a href="https://app.jobsquirrel.nz/privacy.html">我们如何处理你的数据（英文）</a>说明了保留什么、存在哪里、保留多久。</p>
+      </section>
+
+      <section id="data">
+        <h2>你的数据</h2>
+        <p>这里说的是桌面版。浏览器版请看<a href="https://app.jobsquirrel.nz/privacy.html">我们如何处理你的数据（英文）</a>。</p>
+        <p>所有内容都留在你的电脑上、你的岗位库文件夹里：岗位、存下的页面和你的文件。不用账号，没有广告。JobSquirrel 只为两件事联网。一是每天向 GitHub 问一次有没有新版本，并从 GitHub 下载新版本；GitHub 会统计查询次数，我们只看得到每天的总数。你可以在 <b>Settings</b> 里关掉检查。二是你和自己的 AI 聊天时。</p>
+        <h3>备份</h3>
+        <p>选 <b>File → Export Backup…</b>，把整个岗位库存成一个 zip 文件。放在安全的地方，比如移动硬盘。Mac 的“时间机器”也会备份岗位库文件夹。</p>
+        <p>新版 JobSquirrel 要改变岗位库的存储方式时，会先备份并告诉你。点 <b>Show Backup</b> 查看备份。</p>
+        <h3>回收站</h3>
+        <p><b>Move to Trash</b> 把岗位从列表里移走，但不删除。要恢复，就在侧栏打开 <b>Trash</b>，选中岗位，点 <b>Restore</b>。<b>Empty Trash…</b> 会永久删除回收站里的岗位。</p>
+      </section>
+
+      <section id="trouble">
+        <h2>遇到问题？</h2>
+        <details id="connection">
+          <summary>弹窗显示“Open JobSquirrel to save”</summary>
+          <p>软件运行时，扩展才能保存。打开 JobSquirrel，再点 <b>Try Again</b>。如果还是这样，把 JobSquirrel 和 Chrome 都退出，先打开 JobSquirrel，再打开 Chrome。</p>
+          <p>在 Linux 上，以 Snap 或 Flatpak 安装的 Chrome 或 Chromium 连不上软件。Ubuntu 自带的 Chromium 就是 Snap。请从 google.com/chrome 安装 Chrome。</p>
+        </details>
+        <details>
+          <summary>点了松鼠，有些信息没填上</summary>
+          <p>有些网站没有把信息全放在 JobSquirrel 能读到的地方。在弹窗里点 <b>Add</b> 或 <b>Edit details ▾</b>，自己输入；或点框旁边的 <b>Select</b>，在页面上选中那段文字，再点 <b>Use selection</b>。</p>
+        </details>
+        <details>
+          <summary>存下的页面没有图片</summary>
+          <p>你可能点了 <b>Save text only this time</b>，在 Chrome 的提示里选了不允许，或在扩展的设置里选了 <b>Keep text only</b>。如果当时没有允许，下次保存时弹窗会再问。要检查设置，右键点松鼠，选<b>选项</b>。</p>
+        </details>
+        <details>
+          <summary>弹窗说 Chrome 自己的页面不能保存</summary>
+          <p>JobSquirrel 只能保存普通网页，不能保存 Chrome 自己的页面，如新标签页或设置。打开一则招聘广告，再点松鼠。</p>
+        </details>
+        <details>
+          <summary>还是不行？</summary>
+          <p><a href="contact.html">告诉我们</a>：在软件里选 <b>Help → Send Feedback…</b> 会打开同一个页面。</p>
+        </details>
+      </section>
+
+      <section id="keys">
+        <h2>键盘快捷键</h2>
+        <table class="keys">
+          <tr><th>Mac</th><th>Windows 和 Linux</th><th></th></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>1</kbd></td><td><kbd>Ctrl</kbd> <kbd>1</kbd></td><td>显示为看板</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>2</kbd></td><td><kbd>Ctrl</kbd> <kbd>2</kbd></td><td>显示为表格</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>3</kbd></td><td><kbd>Ctrl</kbd> <kbd>3</kbd></td><td>显示为列表</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>F</kbd></td><td><kbd>Ctrl</kbd> <kbd>F</kbd></td><td>搜索岗位</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>K</kbd></td><td><kbd>Ctrl</kbd> <kbd>K</kbd></td><td>Quick Open：按职位或公司跳到岗位</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>N</kbd></td><td><kbd>Ctrl</kbd> <kbd>N</kbd></td><td>新建文件夹</td></tr>
+          <tr><td><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>S</kbd></td><td><kbd>Ctrl</kbd> <kbd>B</kbd></td><td>显示或隐藏侧栏</td></tr>
+          <tr><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd></td><td><kbd>Ctrl</kbd> <kbd>⇧</kbd> <kbd>B</kbd></td><td>显示或隐藏右边的岗位详情</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>/</kbd></td><td>—</td><td>显示或隐藏状态栏</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>,</kbd></td><td><kbd>Ctrl</kbd> <kbd>,</kbd></td><td>打开设置</td></tr>
+          <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>选中上一个或下一个岗位</td></tr>
+          <tr><td>按住 <kbd>⌘</kbd> 或 <kbd>⇧</kbd> 点击</td><td>按住 <kbd>Ctrl</kbd> 或 <kbd>⇧</kbd> 点击</td><td>选中多个岗位，一起移到文件夹或回收站</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>→</kbd> / <kbd>⌘</kbd> <kbd>←</kbd></td><td><kbd>Ctrl</kbd> <kbd>→</kbd> / <kbd>Ctrl</kbd> <kbd>←</kbd></td><td>把岗位移到下一个或上一个状态</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>⌫</kbd></td><td><kbd>Delete</kbd></td><td>把岗位移到回收站</td></tr>
+          <tr><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd></td><td><kbd>Ctrl</kbd> <kbd>⇧</kbd> <kbd>T</kbd></td><td>和 AI 聊这个岗位</td></tr>
+          <tr><td><kbd>⌘</kbd> <kbd>?</kbd></td><td><kbd>F1</kbd></td><td>打开本帮助</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td><kbd>Esc</kbd></td><td>关闭菜单或看板上的岗位卡片</td></tr>
+          <tr><td>—</td><td><kbd>Alt</kbd> 或 <kbd>F10</kbd></td><td>打开菜单</td></tr>
+        </table>
+      </section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>JobSquirrel · 产自新西兰</span>
+    <span><a href="contact.html">联系我们</a> · <a href="https://github.com/foxnz/landfern">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

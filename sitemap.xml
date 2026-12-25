@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jobsquirrel.nz/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://jobsquirrel.nz/help.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://jobsquirrel.nz/contact.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/help.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/contact.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/zh/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/zh/help.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://jobsquirrel.nz/zh/contact.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://jobsquirrel.nz/llms.txt</loc></url>
 </urlset>

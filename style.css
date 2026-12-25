@@ -291,3 +291,13 @@ p kbd, li kbd { white-space: normal; }
   .tour-tabs button { flex: none; }
 }
 @media (max-width: 560px) and (min-width: 381px) { .grid4 { grid-template-columns: 1fr 1fr; } .mini { padding: 16px; } }
+
+/* The language button: in sight on every page and at every width, also where the menu is not. */
+.lang { flex: none; padding: 5px 12px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--fg); font-size: .9rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.lang:hover { border-color: var(--accent); color: var(--accent); }
+header.top nav { margin-left: auto; margin-right: 20px; }
+@media (max-width: 860px) { .site-header .lang { margin-left: auto; } .site-header .lang + .btn { margin-left: 0; } .site-header .bar { gap: 12px; } }
+@media (max-width: 520px) { header.top .lang { margin-left: auto; } }
+/* Chinese: its own sans fonts, and no letters pulled together. */
+:lang(zh) { --sans: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+:lang(zh) :is(h1, h2, h3) { letter-spacing: 0; text-wrap: balance; }

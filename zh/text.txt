@@ -1,0 +1,1247 @@
+# The Chinese of index.html, help.html and contact.html: a line of English as it is in the page, then its Chinese.
+# After a change here or in an English page: node zh/build.mjs
+
+JobSquirrel: your all-in-one job hunting dashboard
+JobSquirrel：找工作的事，一处管好
+
+Your personal all-in-one job hunting dashboard. Save the job ads you find, then keep every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows, Linux and in your browser.
+JobSquirrel 是你自己的求职管理工具。保存看到的招聘广告，再把每次申请、截止日期、面试和简历都放在一处。测试期间免费，可用于 Mac、Windows、Linux 和浏览器。
+
+Save the job ads you find. Keep every application, deadline, interview and CV in one place, on your own computer or in your browser.
+保存看到的招聘广告，把每次申请、截止日期、面试和简历都放在一处：存在你自己的电脑上，或在浏览器里用。
+
+Skip to content
+跳到正文
+
+Main
+主菜单
+
+Features
+功能
+
+In your browser
+浏览器版
+
+Extension
+扩展
+
+Privacy
+隐私
+
+FAQ
+常见问题
+
+Help
+帮助
+
+Sign in
+登录
+
+Download
+下载
+
+Free during the beta · Mac, Windows, Linux and your browser
+测试期间免费 · Mac、Windows、Linux 和浏览器 · 软件界面为英文
+
+Your personal all-in-one<br> job hunting dashboard.
+找工作的事，<br>一处管好。
+
+Save the job ads you find. JobSquirrel keeps every application, deadline, interview and CV in one place: on your own computer, or in your browser.
+保存看到的招聘广告。每次申请、截止日期、面试和简历，JobSquirrel 都替你放在一处：存在你自己的电脑上，或在浏览器里用。
+
+Download for Mac
+下载 Mac 版
+
+Use it in your browser
+在浏览器里用
+
+macOS 14 or later · Windows 10 or 11 · Linux x64 · <a href="#download">All downloads and the Chrome extension</a>
+macOS 14 或更新 · Windows 10 或 11 · Linux x64 · <a href="#download">全部下载和 Chrome 扩展</a>
+
+Look inside JobSquirrel
+看看 JobSquirrel 里面
+
+Board
+看板
+
+Table
+表格
+
+List and details
+列表和详情
+
+Saved ad
+存下的广告
+
+Chrome extension
+Chrome 扩展
+
+The Board: jobs as cards in columns from Saved and Interested to Applied, Interview and Offer, each card with its company, closing date or next step.
+看板：岗位以卡片显示，按状态分列，从 Saved、Interested 到 Applied、Interview 和 Offer，每张卡片上有公司、截止日期或下一步。
+
+The Table: one row per job with company, status, excitement stars, next step, closing date and applied date.
+表格：每个岗位一行，有公司、状态、心仪星级、下一步、截止日期和申请日期。
+
+The List with a job selected, and its details at the right: status, salary, stars, folder, closing date, follow-up, next step, tags and CV.
+列表里选中一个岗位，右边是它的详情：状态、薪资、星级、文件夹、截止日期、跟进、下一步、标签和简历。
+
+A job selected in the list, with its saved copy of the ad at the right, as the ad showed it.
+列表里选中一个岗位，右边是存下的广告副本，和原来的广告一样。
+
+A job ad in Chrome with the JobSquirrel popup open: Saved to JobSquirrel, with folder, status and tags, and a Show in App button.
+Chrome 里的一则招聘广告，JobSquirrel 弹窗开着：已保存，可选文件夹、状态和标签，还有 Show in App 按钮。
+
+The desktop app on macOS with a demo library of made-up jobs.
+macOS 上的桌面版，里面是虚构的示例岗位。
+
+Job sites
+招聘网站
+
+Fills in the job details for you on
+在这些网站上自动填好岗位信息
+
+On any other job page it keeps a full copy and fills in at least the title.
+在其他招聘页面上，它会保存完整副本，并至少填好职位名称。
+
+On your computer
+在你的电脑上
+
+A desktop app, and a Chrome extension that feeds it.
+一个桌面软件，加一个替它收集岗位的 Chrome 扩展。
+
+They work together. The extension saves the ad you are reading; the app keeps your job library on your computer, where you track every application.
+两个一起用：扩展保存你正在看的广告；软件把岗位库放在你的电脑上，你在里面跟踪每次申请。
+
+The desktop app
+桌面软件
+
+Mac, Windows and Linux
+Mac、Windows 和 Linux
+
+The JobSquirrel app on macOS: the list of jobs with a sidebar of folders, tags and documents, and the selected job's details.
+macOS 上的 JobSquirrel：岗位列表，左边是文件夹、标签和文档，右边是所选岗位的详情。
+
+On Windows and Linux the window is the same, with the menu under ☰ and the window buttons at the top right.
+Windows 和 Linux 上的窗口也一样，菜单在 ☰ 里，窗口按钮在右上角。
+
+The Chrome extension
+Chrome 扩展
+
+Click the squirrel on a job ad
+在招聘广告上点一下松鼠
+
+A job ad in Chrome with the JobSquirrel popup: Saved to JobSquirrel, Folder, Status and Tags, Edit details and Show in App.
+Chrome 里的一则招聘广告和 JobSquirrel 弹窗：已保存，有文件夹、状态、标签、修改详情和 Show in App。
+
+Saving a job ad into a demo library. Anything the page doesn’t show, you can add in the popup.
+把一则招聘广告存进示例岗位库。页面上没有的信息，可以在弹窗里补上。
+
+Nothing to install? Use it in your browser.
+不想安装？在浏览器里就能用。
+
+The same Board, Table and List, notes, interviews, CVs and saved ads, with an account you can open from any computer, phone or tablet.
+同样的看板、表格和列表，同样的笔记、面试、简历和存下的广告。有一个账号，就能在任何电脑、手机或平板上打开。
+
+Sign in with Google or your email address
+用 Google 或邮箱登录
+
+Already use the desktop app? <b>Import Library…</b> copies your jobs in
+已经在用桌面版？<b>Import Library…</b> 会把你的岗位复制进来
+
+Download everything, or delete your account, in <b>Settings</b>
+在 <b>Settings</b> 里可以下载全部内容，也可以删除账号
+
+Open JobSquirrel in your browser
+在浏览器里打开 JobSquirrel
+
+JobSquirrel in a browser at app.jobsquirrel.nz: the Board with jobs in columns by status, and the sidebar with folders, tags and documents.
+浏览器里的 JobSquirrel（app.jobsquirrel.nz）：看板按状态分列，左边是文件夹、标签和文档。
+
+app.jobsquirrel.nz with made-up jobs.
+app.jobsquirrel.nz，里面是虚构的岗位。
+
+Which one is for you?
+该用哪一个？
+
+You can use either, or both. They keep separate copies: a change in one doesn’t show in the other.
+用哪个都行，两个都用也行。它们各存一份：在一边改了，另一边不会跟着变。
+
+Desktop app
+桌面版
+
+Save an ad
+保存广告
+
+One click in Chrome, with a full copy of the ad
+在 Chrome 里点一下，留下广告的完整副本
+
+Type it in, or paste the ad’s text and link
+自己输入，或粘贴广告的文字和链接
+
+Where your jobs are
+岗位存在哪里
+
+In a folder on your computer
+你电脑上的一个文件夹
+
+In your account on our server, up to 600 MB
+我们服务器上你的账号里，最多 600 MB
+
+Account
+账号
+
+None
+不需要
+
+Continue with Google, or your email address
+用 Google 或邮箱
+
+Reminders
+提醒
+
+From your computer, while JobSquirrel is running
+JobSquirrel 运行时，由你的电脑提醒
+
+Under the bell, when you have it open
+打开时，在铃铛里看
+
+Chat about a job with your own AI
+用你自己的 AI 聊岗位
+
+Yes
+可以
+
+No
+不可以
+
+Without the internet
+没有网络时
+
+On a phone or tablet
+在手机或平板上
+
+Yes, in the phone’s browser
+可以，用手机的浏览器
+
+From the ad you spot to the offer you sign.
+从看到广告，到签下 offer。
+
+This is the desktop app. Most of it works in your browser too: <a href="#which">what is different</a>.
+下面说的是桌面版。大部分功能在浏览器里也有：<a href="#which">有什么不同</a>。
+
+Save
+保存
+
+Save a job ad from Chrome.
+在 Chrome 里保存招聘广告。
+
+Spotted a role on Seek, LinkedIn or Trade Me Jobs? Click the squirrel in Chrome’s toolbar. JobSquirrel fills in what the ad shows, such as the title, company, pay and location, and keeps a full copy of the ad.
+在 Seek、LinkedIn 或 Trade Me Jobs 上看到合适的岗位？点一下 Chrome 工具栏上的松鼠。JobSquirrel 会填好广告上的信息，如职位、公司、薪资和地点，并保存广告的完整副本。
+
+Choose the folder, status and tags as you save
+保存时就能选文件夹、状态和标签
+
+<b>Show in App</b> takes you straight to the job
+点 <b>Show in App</b> 直接跳到这个岗位
+
+Saved it before? The popup says so
+以前存过？弹窗会告诉你
+
+The popup on a made-up careers page.
+弹窗开在一个虚构的招聘页面上。
+
+Keep
+保留
+
+Keep every ad, even after it comes down.
+广告下架了，你还留着。
+
+Ads disappear when the job closes, often just before your interview. Your copy stays as the ad looked, and opens without the internet.
+岗位一截止，广告就会消失，常常正好在你面试之前。你的副本保持广告原来的样子，没有网络也能打开。
+
+The whole ad: the role, what they want, how to apply
+整则广告都在：工作内容、要求、怎么申请
+
+<b>Open Original</b> while the live ad is still up
+原广告还在时，可以点 <b>Open Original</b> 打开
+
+<b>Open Larger</b> to read it in its own window
+点 <b>Open Larger</b>，在单独的窗口里看
+
+A job selected in the list, with its saved copy of the ad at the right.
+列表里选中一个岗位，右边是存下的广告副本。
+
+The saved copy of an ad, next to your list.
+存下的广告副本，就在列表旁边。
+
+Track
+跟踪
+
+Board, Table or List: track it your way.
+看板、表格还是列表，随你喜欢。
+
+Drag a card from Applied to Interview and the job follows. Switch to a Table to compare jobs at a glance, or a List for the details.
+把卡片从 Applied 拖到 Interview，岗位的状态就跟着变。想一眼比较各个岗位就用表格，想看细节就用列表。
+
+Statuses from Saved to Offer, and your own
+状态从 Saved 到 Offer，也可以自己加
+
+Sort and filter by status, company, location, folder, tag or site
+按状态、公司、地点、文件夹、标签或网站排序和筛选
+
+<kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd> to switch views (<kbd>Ctrl</kbd> on Windows and Linux)
+用 <kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd> 切换视图（Windows 和 Linux 上用 <kbd>Ctrl</kbd>）
+
+The Table view: title, company, status, excitement stars, next step and closing date for each job.
+表格视图：每个岗位的职位、公司、状态、心仪星级、下一步和截止日期。
+
+The Table, with the details panel hidden.
+表格视图，详情栏已隐藏。
+
+Details
+详情
+
+Everything about a job, in one panel.
+一个岗位的所有信息，都在一栏里。
+
+Salary, closing date, the date you applied and the next step. Rate how keen you are, write notes, and keep a record of each interview: when, which round, who with, and what they asked.
+薪资、截止日期、申请日期和下一步。给岗位打心仪星级，写笔记，记下每次面试：什么时候、第几轮、和谁谈、问了什么。
+
+Interviews, stars, next step and notes
+面试、星级、下一步和笔记
+
+The CV and cover letter you sent, any other files, and fields of your own
+你投的简历和求职信、其他文件，还有你自己加的栏目
+
+A history of every status change
+每次状态变化的记录
+
+The details panel showing two interviews for a job: a phone screen and a technical round, each with date, who it was with and notes.
+详情栏里显示一个岗位的两次面试：一次电话面试和一轮技术面试，各有日期、面试官和笔记。
+
+Interviews in the details panel.
+详情栏里的面试记录。
+
+Remind
+提醒
+
+Never miss a closing date or a follow-up.
+不再错过截止日期和跟进。
+
+Set a follow-up day and time on any job. JobSquirrel reminds you then, and before a closing date. Every reminder waits for you under the bell.
+给任何岗位设一个跟进的日期和时间，JobSquirrel 到时提醒你，截止日期之前也会提醒。所有提醒都在铃铛里等你。
+
+Three days before a closing date, and on the day
+截止前三天提醒一次，当天再提醒一次
+
+<b>Done</b> or <b>Snooze</b> from the list
+在提醒列表里点 <b>Done</b> 或 <b>Snooze</b>
+
+Reminders are checked on your computer
+提醒由你自己的电脑计算
+
+The Reminders list under the bell: two Time to follow up reminders, each with Done and Snooze.
+铃铛下的提醒列表：两条该跟进的提醒，各有 Done 和 Snooze。
+
+Follow-up reminders under the bell.
+铃铛下的跟进提醒。
+
+Documents
+文档
+
+Know which CV you sent.
+清楚自己投的是哪份简历。
+
+Keep each version of your CV and cover letter in one place, and link it to the jobs you sent it with. When they call, you know exactly what they read.
+把简历和求职信的每个版本放在一处，并和用它投过的岗位连起来。对方来电时，你知道他们看的是哪一份。
+
+PDF and Word files, kept in your library
+PDF 和 Word 文件，存在你的岗位库里
+
+See how many jobs used each version
+看每个版本用在了多少个岗位上
+
+Pick the CV every AI chat gets
+选一份简历，让每次 AI 聊天都带上
+
+The CVs page: two CV versions, the file, the date added, how many jobs used each, and an In every chat tick.
+简历页面：两个版本，有文件、添加日期、各用于多少个岗位，以及“每次聊天都带上”的勾选。
+
+The CVs page.
+简历页面。
+
+Prepare
+准备
+
+Chat about a job with your own AI.
+用你自己的 AI 聊这个岗位。
+
+Right-click a job and choose <b>Chat About This Job</b>. <b>Claude Code</b> or <b>Codex</b> opens in a terminal inside JobSquirrel, with a copy of the ad, your notes and your CV, signed in to your own account.
+右键点一个岗位，选 <b>Chat About This Job</b>。<b>Claude Code</b> 或 <b>Codex</b> 会在 JobSquirrel 里的终端中打开，带着广告副本、你的笔记和简历，用的是你自己的账号。
+
+Ask for a cover letter, interview questions, or what the employer really wants
+让它写求职信、出面试题，或分析雇主真正想要什么
+
+<b>Use as This Job’s Cover Letter</b> in one click
+点一下 <b>Use as This Job’s Cover Letter</b>，就用作这个岗位的求职信
+
+JobSquirrel sells no AI and sends nothing itself
+JobSquirrel 不卖 AI，自己也不发送任何内容
+
+The Agent tab for a job: Claude Code and Codex, both signed in, each with Open Chat, and a plain terminal.
+一个岗位的 Agent 页：Claude Code 和 Codex 都已登录，各有 Open Chat，还有一个普通终端。
+
+The Agent tab; pictured with stand-in programs, so no AI ran.
+Agent 页；图中用的是替代程序，没有真的运行 AI。
+
+Find
+查找
+
+Find any job in a keystroke.
+按一下键，就能找到岗位。
+
+Search by title, company, place, tag or folder, then narrow it down with filters. <b>Quick Open</b> jumps straight to a job by its title or company.
+按职位、公司、地点、标签或文件夹搜索，再用筛选缩小范围。<b>Quick Open</b> 按职位或公司直接跳到岗位。
+
+<kbd>⌘K</kbd> for Quick Open (<kbd>Ctrl K</kbd> on Windows and Linux)
+按 <kbd>⌘K</kbd> 打开 Quick Open（Windows 和 Linux 上按 <kbd>Ctrl K</kbd>）
+
+Save the filters you use often in the sidebar
+常用的筛选可以存到侧栏
+
+Folders and tags for each job hunt
+每次求职都可以有自己的文件夹和标签
+
+Quick Open over the list: typing dev shows matching jobs with their company and status.
+列表上打开的 Quick Open：输入 dev，显示符合的岗位和它们的公司、状态。
+
+Quick Open.
+Quick Open。
+
+Browse
+浏览
+
+Spot what you already saved.
+一眼看出哪些已经存过。
+
+Turn on the labels in the extension’s settings, and Seek’s search results show a JobSquirrel label with the status of each job you saved.
+在扩展的设置里打开标签，Seek 的搜索结果上就会显示 JobSquirrel 小标签，标出你存过的岗位和它们的状态。
+
+Checked against your own library, on your computer
+只在你的电脑上，和你自己的岗位库核对
+
+Off until you turn it on
+默认关闭，由你打开
+
+Search results where saved jobs carry a JobSquirrel label with their status: Interested, Applied, Interview, Offer.
+搜索结果里，存过的岗位带有 JobSquirrel 标签和状态：Interested、Applied、Interview、Offer。
+
+A demo page laid out like Seek’s results; the labels are the extension’s own.
+仿照 Seek 搜索结果排版的示例页面；标签是扩展真实显示的。
+
+Also in the box
+还有这些
+
+The small things that add up.
+小地方，积少成多。
+
+Folders and tags
+文件夹和标签
+
+One folder for each hunt, tags for everything else.
+每次求职一个文件夹，其他的用标签。
+
+Several libraries
+多个岗位库
+
+Keep this year’s hunt apart from the last one.
+今年的求职和上次的分开放。
+
+Back up in one go
+一次备份全部
+
+<b>Export Backup…</b> puts a whole library in one zip file.
+<b>Export Backup…</b> 把整个岗位库放进一个 zip 文件。
+
+A Trash
+回收站
+
+Deleted by mistake? Restore it.
+删错了？可以恢复。
+
+Works offline
+没有网络也能用
+
+On your computer, your jobs and saved ads open without the internet.
+在你的电脑上，岗位和存下的广告不用联网就能打开。
+
+Updates in the app
+在软件里更新
+
+A card shows what is new. Click <b>Update</b>, then restart.
+有新版本时会出现一张卡片。点 <b>Update</b>，再重新启动。
+
+Light and dark
+浅色和深色
+
+Follows your computer, or choose one in Settings.
+跟随电脑，也可以在 Settings 里选一种。
+
+Keyboard shortcuts
+键盘快捷键
+
+Keys for the things you do most. <a href="help.html#keys">See them</a>
+最常做的事都有快捷键。<a href="help.html#keys">查看</a>
+
+Every status has a squirrel
+每个状态都有一只松鼠
+
+From “ooh” to “I got it!”
+从“咦，不错”到“我拿到了！”
+
+Ooh, this one looks good.
+感兴趣：咦，这个看着不错。
+
+Off it goes. Fingers crossed.
+已申请：投出去了，祝好运。
+
+Tie on. Deep breaths.
+面试：领带打好，深呼吸。
+
+Party time!
+拿到 offer：庆祝一下！
+
+Plenty more acorns.
+未录用：松果还多着呢。
+
+Your data
+你的数据
+
+Your job hunt is your business.
+你找工作的事，只归你管。
+
+With the desktop app, your jobs stay on your computer, and we can’t see them. In your browser, they are kept on our server so that you can reach them from any device. No ads, no tracking, and we don’t sell or share them, in either one.
+用桌面版，岗位都留在你的电脑上，我们看不到。用浏览器版，岗位存在我们的服务器上，这样你在任何设备上都能打开。两种都没有广告、没有跟踪，我们也不会出售或分享。
+
+The desktop app: what stays on your computer
+桌面版：哪些内容留在你的电脑上
+
+In your browser: the privacy page
+浏览器版：隐私页面（英文）
+
+Desktop: plain files, your folder
+桌面版：普通文件，你自己的文件夹
+
+Each job is a folder with its details and its saved copy of the ad. Yours to back up and keep.
+每个岗位一个文件夹，里面有它的信息和存下的广告副本。备份和保管都由你决定。
+
+Desktop: no account
+桌面版：不需要账号
+
+Nothing to sign up for. Install it and start.
+不用注册，装好就能用。
+
+Desktop: online only when it must be
+桌面版：必要时才联网
+
+The extension reads a job ad only when you click it. Once a day the app asks GitHub for the newest version; GitHub counts these checks and we see only the daily total. Turn it off in <b>Settings</b>.
+只有你点了扩展，它才会读取招聘广告。软件每天向 GitHub 问一次有没有新版本；GitHub 会统计查询次数，我们只看得到每天的总数。可以在 <b>Settings</b> 里关掉。
+
+In your browser: yours to take or delete
+浏览器版：可以带走，也可以删除
+
+Your library is on a server in Sydney, with an encrypted connection and disk. <b>Settings</b> has Export for all of it, and Delete Account.
+你的岗位库在悉尼的服务器上，连接和硬盘都加密。在 <b>Settings</b> 里可以导出全部内容，也可以删除账号。
+
+Set up in a minute
+一分钟装好
+
+Add the extension to Chrome: one drag.
+把扩展加进 Chrome：拖一下就好。
+
+The app shows you how on its first screen, and its copy of the extension updates itself. No app at hand? Download the extension and drag the file in.
+软件的第一个画面会教你怎么做，它带的扩展会自己更新。手边没有软件？下载扩展，把文件拖进去。
+
+Open Chrome’s extensions
+打开 Chrome 的扩展页面
+
+Click <b>⋮</b> (top right) → <b>Extensions</b> → <b>Manage Extensions</b>. Turn on <b>Developer mode</b>, top right, and leave it on.
+点右上角的 <b>⋮</b> → <b>扩展程序</b> → <b>管理扩展程序</b>。打开右上角的<b>开发者模式</b>，并让它一直开着。
+
+Drag it in
+拖进去
+
+Drag the <b>JobSquirrel extension</b> tile from the app onto that page. Or drag the downloaded file from your Downloads folder; no need to unzip.
+把软件里的 <b>JobSquirrel extension</b> 方块拖到那个页面上。或者把“下载”文件夹里的扩展文件拖进去，不用解压。
+
+Click the squirrel
+点一下松鼠
+
+It is in Chrome’s toolbar on any job ad. Not there? Look under the puzzle piece.
+打开任何招聘广告，松鼠就在 Chrome 的工具栏上。没看到？到拼图图标里找。
+
+JobSquirrel’s first screen: 1. Open Chrome’s extensions. 2. Drag the JobSquirrel extension tile onto that page, or download the file. 3. Save a job.
+JobSquirrel 的第一个画面：1. 打开 Chrome 的扩展页面。2. 把 JobSquirrel extension 方块拖到那个页面上，或下载文件。3. 保存一个岗位。
+
+The app’s first screen walks you through it.
+软件的第一个画面会一步步带你做。
+
+Get JobSquirrel. It’s free during the beta.
+下载 JobSquirrel，测试期间免费。
+
+Install the app for your system, then add the Chrome extension. Or <a href="https://app.jobsquirrel.nz/">use it in your browser</a>, with nothing to install. Every release, with checksums, is on <a href="https://github.com/foxnz/landfern/releases/latest">our download page</a>.
+先安装适合你系统的软件，再添加 Chrome 扩展。也可以<a href="https://app.jobsquirrel.nz/">在浏览器里用</a>，什么都不用装。所有版本和校验值都在<a href="https://github.com/foxnz/landfern/releases/latest">下载页面</a>。
+
+macOS 14 or later. One download for Apple silicon and Intel Macs.
+macOS 14 或更新。Apple 芯片和 Intel 的 Mac 用同一个文件。
+
+Download .dmg
+下载 .dmg
+
+Windows 10 or 11, 64-bit. Not signed yet: <a href="#windows-warning">if Windows warns you</a>.
+Windows 10 或 11，64 位。尚未签名：<a href="#windows-warning">Windows 出现警告时怎么办</a>。
+
+Download .exe
+下载 .exe
+
+64-bit Intel or AMD. .deb for Ubuntu, Debian and Mint; AppImage for others (<a href="help.html#install">which one?</a>).
+64 位 Intel 或 AMD。Ubuntu、Debian 和 Mint 用 .deb；其他用 AppImage（<a href="help.html#install">该用哪个？</a>）。
+
+Saves the job ad you are reading into the app. You need it as well as the app.
+把你正在看的招聘广告存进软件。要和软件一起用。
+
+Download .zip
+下载 .zip
+
+Questions
+大家常问的
+
+What do I need?
+需要准备什么？
+
+On your computer, two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak. In your browser, only an account.
+在电脑上用，要下载两样：JobSquirrel 软件和它的 Chrome 扩展。软件可用于 macOS 14 或更新的 Mac、装有 Windows 10 或 11 的 64 位电脑，以及装有 Linux 的 64 位 Intel 或 AMD 电脑。还需要 Google Chrome；在 Linux 上请从 google.com/chrome 安装，不要用 Snap 或 Flatpak 版。在浏览器里用，只需要一个账号。
+
+Is it free?
+免费吗？
+
+Yes, during the beta, and there are no ads. The desktop app needs no account; JobSquirrel in your browser does.
+测试期间免费，也没有广告。桌面版不需要账号，浏览器版需要。
+
+Where are my jobs kept?
+我的岗位存在哪里？
+
+With the desktop app, in a library folder on your computer that you choose when you first open it, as plain files: one folder per job, with its details and the saved copy of the ad. <b>Export Backup…</b> puts the whole library in one zip file. More in <a href="help.html#data">Your data</a>. In your browser, in your account on our server in Sydney, Australia: <a href="https://app.jobsquirrel.nz/privacy.html">how we handle your data</a>.
+用桌面版，存在你电脑上的岗位库文件夹里，第一次打开时由你选位置。里面是普通文件：每个岗位一个文件夹，有它的信息和存下的广告副本。<b>Export Backup…</b> 把整个岗位库放进一个 zip 文件。详见<a href="help.html#data">你的数据</a>。用浏览器版，存在我们位于澳大利亚悉尼的服务器上、你的账号里：<a href="https://app.jobsquirrel.nz/privacy.html">我们如何处理你的数据（英文）</a>。
+
+Can I move my jobs from the desktop app to my browser?
+能把桌面版的岗位搬到浏览器版吗？
+
+Yes. Make an account, then choose <b>Import Library…</b> and your <b>Saved-Jobs</b> folder. It copies your jobs, saved ads and documents into an empty account; the ones on your computer stay as they are. After that the two are separate: a change in one doesn’t show in the other. To see jobs from your browser in the desktop app, export them in Settings, unzip the file and open the folder in it as a library.
+可以。先注册账号，再选 <b>Import Library…</b> 和你的 <b>Saved-Jobs</b> 文件夹。它会把岗位、存下的广告和文档复制到空账号里，电脑上的保持不变。之后两边各自独立：在一边改了，另一边不会跟着变。想在桌面版里看浏览器版的岗位，就在 Settings 里导出，解压后把里面的文件夹作为岗位库打开。
+
+Does the Chrome extension save into my browser account?
+Chrome 扩展能存到我的浏览器版账号里吗？
+
+Not yet. It saves into the desktop app. In your browser, click <b>+</b> and type the job in, or paste the ad’s text and link.
+还不能，它只存到桌面版。在浏览器版里，点 <b>+</b> 自己输入岗位，或粘贴广告的文字和链接。
+
+Is there a phone app?
+有手机应用吗？
+
+Not yet. On a phone or tablet, open app.jobsquirrel.nz in its browser and sign in.
+还没有。在手机或平板的浏览器里打开 app.jobsquirrel.nz 并登录就能用。
+
+Which job sites work?
+支持哪些招聘网站？
+
+JobSquirrel fills in the details on Seek, LinkedIn, Trade Me Jobs, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette. On any other job page it keeps a full copy and fills in at least the title; you add the rest. <a href="help.html#sites">Supported sites</a>
+在 Seek、LinkedIn、Trade Me Jobs、Indeed、SEEK Grad、Prosple、Student Job Search、SEEK Volunteer、Hays 和 Education Gazette 上，JobSquirrel 会自动填好信息。在其他招聘页面上，它会保存完整副本，并至少填好职位名称，其余由你补上。<a href="help.html#sites">支持的网站</a>
+
+Windows warns me about the download
+Windows 对下载的文件发出警告
+
+The Windows version is not signed yet. Click <b>More info</b>, then <b>Run anyway</b>. If there is no <b>Run anyway</b>, it can’t be installed on that PC yet. Download it only from this website or our <a href="https://github.com/foxnz/landfern/releases/latest">download page</a>.
+Windows 版尚未签名。点<b>更多信息</b>，再点<b>仍要运行</b>。如果没有<b>仍要运行</b>，这台电脑目前还装不了。请只从本网站或我们的<a href="https://github.com/foxnz/landfern/releases/latest">下载页面</a>下载。
+
+Linux: the .deb or the AppImage?
+Linux：用 .deb 还是 AppImage？
+
+On Ubuntu, Debian and Linux Mint, use the .deb. On Ubuntu 24.04 and later, JobSquirrel won’t run from the AppImage, because Ubuntu doesn’t give it the security sandbox JobSquirrel needs. On other Linux, use the AppImage. <a href="help.html#install">How to install</a>
+Ubuntu、Debian 和 Linux Mint 用 .deb。在 Ubuntu 24.04 及更新版本上，AppImage 版无法运行，因为 Ubuntu 不给它 JobSquirrel 需要的安全沙盒。其他 Linux 用 AppImage。<a href="help.html#install">安装方法</a>
+
+Can an AI help me with an application?
+AI 能帮我准备申请吗？
+
+Yes, in the desktop app, with the AI you already pay for. Right-click a job and choose <b>Chat About This Job</b>: Claude Code or Codex opens with a copy of the ad, your notes and your CV, signed in as you. More in <a href="help.html#chat">Chat with your AI</a>.
+能，在桌面版里，用你已经在付费使用的 AI。右键点一个岗位，选 <b>Chat About This Job</b>：Claude Code 或 Codex 会带着广告副本、你的笔记和简历打开，用你自己的账号。详见<a href="help.html#chat">和你的 AI 聊天</a>。
+
+The extension says JobSquirrel isn’t running
+扩展说 JobSquirrel 没有运行
+
+Open the JobSquirrel app, then click <b>Try Again</b>. More in <a href="help.html#trouble">Something wrong?</a>
+打开 JobSquirrel 软件，再点 <b>Try Again</b>。详见<a href="help.html#trouble">遇到问题？</a>
+
+Ready to try JobSquirrel?
+准备试试 JobSquirrel 吗？
+
+It’s free, and in beta. Something broken, confusing or missing? Tell us, and a person reads it.
+它免费，还在测试中。有什么坏了、看不懂或缺少的？告诉我们，会有真人看。
+
+All downloads
+全部下载
+
+Send feedback
+发送反馈
+
+Your personal job hunting dashboard. Made in New Zealand, which has no wild squirrels. Now it has one.
+你自己的求职管理工具。产自新西兰：这里没有野生松鼠，现在有一只了。
+
+Product
+产品
+
+Release notes
+更新说明（英文）
+
+Something wrong?
+遇到问题？
+
+Contact
+联系我们
+
+Project
+项目
+
+JobSquirrel Help
+JobSquirrel 使用帮助
+
+How to install JobSquirrel, save job ads from Seek, Trade Me Jobs, LinkedIn, Indeed and other New Zealand job sites, and keep track of your applications.
+如何安装 JobSquirrel，从 Seek、Trade Me Jobs、LinkedIn、Indeed 等新西兰招聘网站保存招聘广告，并跟踪你的申请。
+
+On this page
+本页内容
+
+Install
+安装
+
+Save a job
+保存岗位
+
+Find your jobs
+查找岗位
+
+Keep track
+跟踪进度
+
+Chat with your AI
+和你的 AI 聊天
+
+Folders and libraries
+文件夹和岗位库
+
+How to use JobSquirrel
+JobSquirrel 使用方法
+
+JobSquirrel has two parts: an app on your computer that keeps your jobs, and a Chrome extension that saves job ads into it. This page shows you how to set up both and use them day to day. No app? You can also use JobSquirrel <a href="#web">in your browser</a>.
+JobSquirrel 有两部分：电脑上的软件保存你的岗位，Chrome 扩展把招聘广告存进软件。本页教你装好两者并在日常使用。不想装软件？也可以<a href="#web">在浏览器里用</a>。软件界面是英文，所以下面的按钮和菜单都写英文原名。
+
+On Windows and Linux, the menus are behind <b>☰</b> at the top left of the window. <kbd>Alt</kbd> or <kbd>F10</kbd> opens them too.
+在 Windows 和 Linux 上，菜单在窗口左上角的 <b>☰</b> 里，按 <kbd>Alt</kbd> 或 <kbd>F10</kbd> 也能打开。
+
+JobSquirrel has two parts, and you need both: the <b>app</b> keeps your job library on your computer, and the <b>Chrome extension</b> saves job ads into it.
+JobSquirrel 有两部分，两个都要装：<b>软件</b>把岗位库放在你的电脑上，<b>Chrome 扩展</b>把招聘广告存进去。
+
+1. The app
+1. 软件
+
+Download JobSquirrel: <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg"><b>for Mac</b></a> (macOS 14 or later), <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe"><b>for Windows</b></a> (10 or 11, 64-bit), or for Linux (64-bit Intel or AMD): the <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb"><b>.deb</b></a> for Ubuntu, Debian and Linux Mint, or the <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage"><b>AppImage</b></a> for other distributions.
+下载 JobSquirrel：<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg"><b>Mac 版</b></a>（macOS 14 或更新）、<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Setup.exe"><b>Windows 版</b></a>（10 或 11，64 位），或 Linux 版（64 位 Intel 或 AMD）：Ubuntu、Debian 和 Linux Mint 用 <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-amd64.deb"><b>.deb</b></a>，其他发行版用 <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-x86_64.AppImage"><b>AppImage</b></a>。
+
+Mac: open the download and drag JobSquirrel into your <b>Applications</b> folder. Windows: open the download; if Windows warns you, click <b>More info</b>, then <b>Run anyway</b>. Linux: open the .deb to install it, or run <kbd>sudo apt install ./JobSquirrel-amd64.deb</kbd> in the folder you downloaded it to. On other distributions, make the AppImage executable (<b>Properties</b> → <b>Allow executing as program</b>) and open it. On Ubuntu 24.04 and later, use the .deb: it sets up the security sandbox JobSquirrel needs, which Ubuntu does not give AppImages. If you open the AppImage there, JobSquirrel tells you and offers the .deb. Use Chrome from <a href="https://www.google.com/chrome/">google.com/chrome</a>: a Chrome or Chromium installed as a Snap or Flatpak cannot reach the app. Ubuntu’s own Chromium is a Snap.
+Mac：打开下载的文件，把 JobSquirrel 拖进<b>应用程序</b>文件夹。Windows：打开下载的文件；如果 Windows 发出警告，点<b>更多信息</b>，再点<b>仍要运行</b>。Linux：打开 .deb 安装，或在下载文件夹里运行 <kbd>sudo apt install ./JobSquirrel-amd64.deb</kbd>。在其他发行版上，把 AppImage 设为可执行（<b>属性</b> → <b>允许作为程序执行</b>）再打开。Ubuntu 24.04 及更新版本请用 .deb：它会设好 JobSquirrel 需要的安全沙盒，而 Ubuntu 不给 AppImage 这个沙盒。如果在那里打开 AppImage，JobSquirrel 会说明原因并提供 .deb。Chrome 请从 <a href="https://www.google.com/chrome/">google.com/chrome</a> 安装：以 Snap 或 Flatpak 安装的 Chrome 或 Chromium 连不上软件。Ubuntu 自带的 Chromium 就是 Snap。
+
+The first time, JobSquirrel shows its start page. Click <b>Create</b>, then <b>Create</b> again, to make a library called <b>Saved-Jobs</b> in your home folder; you can give it another name, or choose another place with <b>Browse…</b>. That is where your jobs are kept. If you already have a <b>Saved-Jobs</b> library in your home folder, the start page lists it: click it to open it. Already have a library somewhere else? Click <b>Open</b> and choose its folder.
+第一次打开时，JobSquirrel 显示开始页。点 <b>Create</b>，再点一次 <b>Create</b>，就会在你的个人文件夹里建一个叫 <b>Saved-Jobs</b> 的岗位库；你可以换个名字，或用 <b>Browse…</b> 选别的位置。你的岗位就存在那里。如果个人文件夹里已有 <b>Saved-Jobs</b> 岗位库，开始页会列出它，点一下就打开。岗位库在别处？点 <b>Open</b>，选它的文件夹。
+
+Moved your library, or keep it on a drive? If JobSquirrel can't find it, the start page lists it with <b>Locate…</b>, and a library on a drive opens by itself when you connect the drive.
+移动过岗位库，或把它放在移动硬盘上？JobSquirrel 找不到它时，开始页会列出它，旁边有 <b>Locate…</b>；放在移动硬盘上的岗位库，接上硬盘就会自己打开。
+
+The start page: New library with Create, and Open library with Open.
+开始页：New library 旁有 Create，Open library 旁有 Open。
+
+Only download JobSquirrel from the official download page or a link on this website, and check the checksum listed with each release if you like.
+请只从官方下载页面或本网站的链接下载 JobSquirrel。需要的话，可以核对每个版本列出的校验值。
+
+2. The Chrome extension
+2. Chrome 扩展
+
+On JobSquirrel's first screen, click <b>Open Extensions</b> (on Windows, click <b>Open Chrome</b>, then <b>⋮</b> → <b>Extensions</b> → <b>Manage Extensions</b>; on Linux, click <b>Copy Address</b> and paste it into Chrome's address bar), or type <kbd>chrome://extensions</kbd> in Chrome. Turn on <b>Developer mode</b> (top right). Leave it on: Chrome turns the extension off without it.
+在 JobSquirrel 的第一个画面点 <b>Open Extensions</b>（Windows 上点 <b>Open Chrome</b>，再点 <b>⋮</b> → <b>扩展程序</b> → <b>管理扩展程序</b>；Linux 上点 <b>Copy Address</b>，粘贴到 Chrome 的地址栏），或在 Chrome 里输入 <kbd>chrome://extensions</kbd>。打开右上角的<b>开发者模式</b>，并让它一直开着：关掉后 Chrome 会停用扩展。
+
+Drag the <b>JobSquirrel extension</b> tile from JobSquirrel's first screen onto that page. You also find the tile in <b>Help → Get the Extension…</b> (on Windows and Linux, click <b>☰</b>, then <b>Help</b>). This copy updates itself. Can't drag? <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip"><b>Download the extension</b></a> and drag the downloaded file in instead; no need to unzip it. JobSquirrel's first screen shows a check mark when it is connected.
+把 JobSquirrel 第一个画面上的 <b>JobSquirrel extension</b> 方块拖到那个页面上。<b>Help → Get the Extension…</b> 里也有这个方块（Windows 和 Linux 上先点 <b>☰</b>，再点 <b>Help</b>）。这样装的扩展会自己更新。拖不了？<a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip"><b>下载扩展</b></a>，把下载的文件拖进去，不用解压。连上之后，JobSquirrel 的第一个画面会显示一个勾。
+
+The squirrel is in Chrome's toolbar. Not there? Click the puzzle piece and pin <b>JobSquirrel</b>.
+松鼠在 Chrome 的工具栏上。没看到？点拼图图标，把 <b>JobSquirrel</b> 固定住。
+
+<b>Removed it by accident?</b> In JobSquirrel, choose <b>Help → Get the Extension…</b>, or <b>Add to Chrome…</b> in Settings. Then drag the tile in again (or download it). Your saved jobs are not affected.
+<b>不小心删掉了？</b>在 JobSquirrel 里选 <b>Help → Get the Extension…</b>，或 Settings 里的 <b>Add to Chrome…</b>，再把方块拖进去（或下载）。存下的岗位不受影响。
+
+<b>A new version?</b> If you added it by dragging the tile from the app, it updates itself. If you added the downloaded file, download the new one and drag it in again.
+<b>有新版本？</b>如果是从软件里拖方块装的，它会自己更新。如果装的是下载的文件，请下载新的，再拖进去一次。
+
+New versions of the app
+软件的新版本
+
+JobSquirrel checks for a new version once a day, and you can choose <b>Check for Updates…</b> any time (on a Mac in the JobSquirrel menu; on Windows and Linux, click <b>☰</b>, then <b>Help</b>). When there is one, a card in the corner of the window shows what is new. Click <b>Update</b>: JobSquirrel downloads it from GitHub and checks that it is ours. While it downloads, you can tuck the card away with <b>–</b>; the status bar at the bottom keeps showing how far it has got, and a click on it brings the card back. On a Mac it installs when you quit, or click <b>Restart Now</b>. On Windows, click <b>Restart to Update</b>; on Linux, click <b>Restart</b>. With the Linux .deb, it asks for your password first. Your jobs are not touched.
+JobSquirrel 每天检查一次新版本，你也可以随时选 <b>Check for Updates…</b>（Mac 上在 JobSquirrel 菜单里；Windows 和 Linux 上点 <b>☰</b>，再点 <b>Help</b>）。有新版本时，窗口角上会出现一张卡片，说明有什么新内容。点 <b>Update</b>：JobSquirrel 从 GitHub 下载，并核对它确实来自我们。下载时可以点 <b>–</b> 把卡片收起来；底部的状态栏会继续显示进度，点一下卡片就回来。在 Mac 上，退出软件时就会安装，或点 <b>Restart Now</b>。在 Windows 上点 <b>Restart to Update</b>；在 Linux 上点 <b>Restart</b>，用 .deb 安装的会先要你输入密码。你的岗位不会改动。
+
+On a Mac, <b>Settings</b> has an <b>Updates</b> group that shows where the update stands, with <b>Check Now</b>; your version is in <b>About JobSquirrel</b> in the JobSquirrel menu. On a smaller screen, scroll in Settings to reach every group. On Windows and Linux, this is at the bottom of <b>Settings</b>, under <b>About</b>, with your version. Two switches are there: <b>Check for updates automatically</b>, which is on, and <b>Download updates automatically</b>, which is off until you turn it on (not offered for the Linux .deb).
+在 Mac 上，<b>Settings</b> 里的 <b>Updates</b> 一组显示更新进度，还有 <b>Check Now</b>；版本号在 JobSquirrel 菜单的 <b>About JobSquirrel</b> 里。屏幕较小时，在 Settings 里往下滚动就能看到每一组。在 Windows 和 Linux 上，这些在 <b>Settings</b> 最下面的 <b>About</b> 里，版本号也在那里。那里有两个开关：<b>Check for updates automatically</b> 默认打开；<b>Download updates automatically</b> 默认关闭，由你打开（Linux 的 .deb 没有这一项）。
+
+Uninstall
+卸载
+
+Your jobs stay in your library folder until you delete it yourself.
+你的岗位会一直留在岗位库文件夹里，直到你自己删除。
+
+On a Mac or Linux, first turn off <b>Open JobSquirrel when I log in</b> in Settings. On a Mac, then quit JobSquirrel and drag it from <b>Applications</b> to the Trash. On Windows, uninstall it in <b>Settings → Apps</b>; this also stops it opening when you sign in and removes its link with Chrome. On Linux, remove the .deb in your software centre or with <kbd>sudo apt remove jobsquirrel</kbd>, or delete the AppImage.
+在 Mac 或 Linux 上，先在 Settings 里关掉 <b>Open JobSquirrel when I log in</b>。在 Mac 上，再退出 JobSquirrel，把它从<b>应用程序</b>拖到废纸篓。在 Windows 上，到<b>设置 → 应用</b>里卸载；这也会取消登录时自动打开，并删除它和 Chrome 的连接。在 Linux 上，用软件中心或 <kbd>sudo apt remove jobsquirrel</kbd> 删除 .deb，或直接删掉 AppImage。
+
+In Chrome, go to <kbd>chrome://extensions</kbd> and remove the extension.
+在 Chrome 里打开 <kbd>chrome://extensions</kbd>，移除扩展。
+
+If you chatted with an AI, the copies made for it are in <b>Saved-Jobs-Chats</b> in your home folder; delete it if you no longer want them.
+如果用 AI 聊过天，给它的副本在个人文件夹的 <b>Saved-Jobs-Chats</b> 里；不需要了就删掉。
+
+On a Mac, to remove its settings too, delete <b>Saved-Jobs-Extension</b> in your home folder, and <b>Application Support/JobSquirrel</b> and <b>Logs/JobSquirrel</b> in your Library folder, and Chrome's link file <b>nz.hireme.link.json</b> in <b>Library/Application Support/Google/Chrome/NativeMessagingHosts</b>.
+在 Mac 上，如果设置也想删掉，请删除个人文件夹里的 <b>Saved-Jobs-Extension</b>、“资源库”里的 <b>Application Support/JobSquirrel</b> 和 <b>Logs/JobSquirrel</b>，以及 <b>Library/Application Support/Google/Chrome/NativeMessagingHosts</b> 里 Chrome 的连接文件 <b>nz.hireme.link.json</b>。
+
+On Linux, to remove its settings too, delete these folders in your home folder: <b>Saved-Jobs-Extension</b>, <b>.config/JobSquirrel</b> and <b>.local/state/JobSquirrel</b>. Also delete <b>nz.hireme.link.json</b> in <b>.config/google-chrome/NativeMessagingHosts</b>.
+在 Linux 上，如果设置也想删掉，请删除个人文件夹里的这些文件夹：<b>Saved-Jobs-Extension</b>、<b>.config/JobSquirrel</b> 和 <b>.local/state/JobSquirrel</b>，以及 <b>.config/google-chrome/NativeMessagingHosts</b> 里的 <b>nz.hireme.link.json</b>。
+
+On Windows, to remove its settings too, delete <b>Saved-Jobs-Extension</b> in your home folder and the <b>JobSquirrel</b> folder in <b>%LOCALAPPDATA%</b>.
+在 Windows 上，如果设置也想删掉，请删除个人文件夹里的 <b>Saved-Jobs-Extension</b> 和 <b>%LOCALAPPDATA%</b> 里的 <b>JobSquirrel</b> 文件夹。
+
+Make sure the JobSquirrel app is open.
+确认 JobSquirrel 软件开着。
+
+Open a job ad on Seek, Trade Me Jobs, LinkedIn, Indeed, a graduate or volunteer site, or a company's own careers page.
+在 Seek、Trade Me Jobs、LinkedIn、Indeed、毕业生或志愿者网站，或公司自己的招聘页面上打开一则广告。
+
+Click the squirrel in Chrome's toolbar. JobSquirrel saves the job straight away: it reads the title, company, location and the rest from the page. The popup says <b>Saved to JobSquirrel</b>.
+点一下 Chrome 工具栏上的松鼠。JobSquirrel 马上保存这个岗位：从页面读取职位、公司、地点等信息。弹窗会显示 <b>Saved to JobSquirrel</b>。
+
+If you want, pick a <b>Folder</b> and a <b>Status</b>, or add <b>Tags</b>, in the popup. Each change is saved as you make it.
+需要的话，在弹窗里选 <b>Folder</b>（文件夹）和 <b>Status</b>（状态），或加 <b>Tags</b>（标签）。每次改动都会马上保存。
+
+JobSquirrel keeps a copy of the whole ad on your computer, so you can still read it after the site takes it down.
+JobSquirrel 会在你的电脑上保存整则广告的副本，网站把它下架以后你仍然能看。
+
+Supported sites
+支持的网站
+
+On these sites JobSquirrel fills in the job details for you:
+在这些网站上，JobSquirrel 会自动填好岗位信息：
+
+<b>Job boards:</b> Seek (New Zealand and Australia), Trade Me Jobs, LinkedIn, Indeed
+<b>招聘网站：</b>Seek（新西兰和澳大利亚）、Trade Me Jobs、LinkedIn、Indeed
+
+<b>Graduate jobs:</b> SEEK Grad, Prosple, Student Job Search (sign in to see every detail)
+<b>毕业生岗位：</b>SEEK Grad、Prosple、Student Job Search（登录后才能看到全部信息）
+
+<b>Volunteering:</b> SEEK Volunteer and regional volunteer centres such as Volunteering Auckland (the role's title)
+<b>志愿者岗位：</b>SEEK Volunteer，以及 Volunteering Auckland 等地区志愿者中心（填好岗位名称）
+
+<b>Sector and employer sites:</b> Education Gazette, Hays, and employers' careers pages that describe their jobs in the standard way many sites use
+<b>行业和雇主网站：</b>Education Gazette、Hays，以及用通用标准格式描述岗位的雇主招聘页面
+
+Any other job page works too: JobSquirrel keeps a copy of the page and fills in what the page provides, at least the title. Use <b>Select</b> or type to add the rest. More sites come in later versions.
+其他招聘页面也能用：JobSquirrel 会保存页面副本，并填好页面提供的信息，至少有职位名称。其余的用 <b>Select</b> 选取或自己输入。以后的版本会支持更多网站。
+
+If a detail is missing or wrong
+信息缺少或不对时
+
+If JobSquirrel didn't find a detail, the popup says so, for example “Not found on the page: salary.” Click <b>Add</b>, or click <b>Edit details ▾</b> to see every detail. Type in the box, or click <b>Select</b> next to it, highlight that text on the job page and click <b>Use selection</b>. The popup comes back with it filled in and marks it “selected by hand”. If the popup doesn't come back by itself, click the squirrel again. Your changes are saved as you go.
+JobSquirrel 没找到某项信息时，弹窗会说明，例如“Not found on the page: salary.”（页面上没有找到薪资）。点 <b>Add</b>，或点 <b>Edit details ▾</b> 查看全部信息。在框里输入，或点旁边的 <b>Select</b>，在招聘页面上选中那段文字，再点 <b>Use selection</b>。弹窗会带着填好的内容回来，并标上“selected by hand”（手动选取）。如果弹窗没有自己回来，再点一下松鼠。改动会随时保存。
+
+“One OK from Chrome, then it saves”
+“在 Chrome 里点一次允许，就能保存”
+
+Your copy of the ad keeps its pictures and layout. For that, Chrome needs your OK once. The first time you save, the popup asks for it: click <b>Continue</b>, then <b>Allow</b> on Chrome's own message, and the job is saved. Click <b>Save text only this time</b> to keep just the words of this ad; the popup asks again next time. JobSquirrel only reads the page you are on, and only when you click the squirrel, and Seek’s search results if you turn on <b>Show which jobs I've saved on Seek search results</b>.
+广告副本会保留图片和排版。为此，Chrome 需要你同意一次。第一次保存时，弹窗会问你：点 <b>Continue</b>，再在 Chrome 自己的提示里点<b>允许</b>，岗位就存好了。点 <b>Save text only this time</b> 则只保存这则广告的文字，下次还会再问。JobSquirrel 只读取你正在看的页面，而且只在你点松鼠时读取；只有你打开了 <b>Show which jobs I've saved on Seek search results</b>，它才会读取 Seek 的搜索结果。
+
+Extension settings
+扩展的设置
+
+Right-click the squirrel and choose <b>Options</b>. Under <b>Copies of job ads</b>, choose <b>Keep pictures and layout</b> or <b>Keep text only</b>. With text only, Chrome never asks for its OK. You can also turn on <b>Show which jobs I've saved on Seek search results</b>: a small JobSquirrel label with the status then shows next to each job you saved. It is off until you turn it on.
+右键点松鼠，选<b>选项</b>。在 <b>Copies of job ads</b> 下，选 <b>Keep pictures and layout</b>（保留图片和排版）或 <b>Keep text only</b>（只保留文字）。只保留文字时，Chrome 不会再要求同意。你还可以打开 <b>Show which jobs I've saved on Seek search results</b>：你存过的每个岗位旁会出现一个带状态的 JobSquirrel 小标签。它默认是关的。
+
+Already saved?
+已经存过？
+
+If you click the squirrel on an ad you saved before, JobSquirrel doesn't save it twice. The popup says when you saved it, and you can change its folder, status or tags there, for example right after you apply. Click <b>Show in App</b> to jump to it. If it is in the Trash, the popup says <b>In your Trash</b>; click <b>Restore</b> to bring it back.
+在存过的广告上点松鼠，JobSquirrel 不会再存一份。弹窗会告诉你是什么时候存的，你可以在那里改文件夹、状态或标签，比如刚投完简历时。点 <b>Show in App</b> 跳到这个岗位。如果它在回收站里，弹窗会显示 <b>In your Trash</b>；点 <b>Restore</b> 恢复。
+
+The window has three parts: the sidebar on the left, your jobs in the middle, and the details of the selected job on the right.
+窗口分三部分：左边是侧栏，中间是岗位，右边是所选岗位的详情。
+
+Sidebar
+侧栏
+
+<b>All Jobs</b> shows everything. <b>Unfiled</b> shows jobs not in a folder. Below them are your folders, your tags and saved filters once you have some, and the Trash. With no folders yet, <b>Folders</b> shows <b>New Folder…</b>. Click any of them to see just those jobs. Under <b>Documents</b>, <b>CVs</b> and <b>Cover letters</b> list every file you added and the jobs you used it for.
+<b>All Jobs</b> 显示全部岗位，<b>Unfiled</b> 显示没有放进文件夹的岗位。下面是你的文件夹、标签和存下的筛选（有了才显示），还有回收站。还没有文件夹时，<b>Folders</b> 下显示 <b>New Folder…</b>。点任何一项，就只看那些岗位。在 <b>Documents</b> 下，<b>CVs</b>（简历）和 <b>Cover letters</b>（求职信）列出你添加的每个文件，以及用过它的岗位。
+
+Filters
+筛选
+
+Above the list, click <b>Status</b>, <b>Company</b>, <b>Location</b>, <b>Folder</b>, <b>Tag</b> or <b>Source</b> and tick what you want to see. Each choice shows how many jobs match. Ticking two options in one filter shows jobs with either; using two filters shows jobs that match both. Click <b>Clear</b> to see all jobs again. Click a company or place in a job's details to see all jobs there.
+在列表上方点 <b>Status</b>、<b>Company</b>、<b>Location</b>、<b>Folder</b>、<b>Tag</b> 或 <b>Source</b>，勾选想看的。每个选项旁会显示有多少个岗位符合。同一个筛选里勾两项，符合任一项的都会显示；用两个筛选，只显示两边都符合的。点 <b>Clear</b> 看回全部岗位。点岗位详情里的公司或地点，可以看那里的所有岗位。
+
+When you use a set of filters often, click <b>Save Filter…</b> and give it a name. It appears in the sidebar.
+一组筛选经常用时，点 <b>Save Filter…</b> 给它起个名字，它就会出现在侧栏里。
+
+Typing “developer” in Search jobs, then choosing Applied in the Status filter, leaves the two matching jobs.
+在搜索框输入 developer，再在 Status 筛选里选 Applied，只剩下两个符合的岗位。
+
+Board, Table and List
+看板、表格和列表
+
+<b>Board</b> shows a column for each status, so you can see where every application stands. Click the arrow in a column's heading to fold it into a thin strip, and click the strip to open it again; <b>Rejected</b> starts folded. <b>Table</b> shows every detail as a spreadsheet; click a column's heading to sort by it. <b>List</b> shows your jobs one under another. <b>Sort</b> changes the order. JobSquirrel remembers which one you used last.
+<b>Board</b>（看板）每个状态一列，一眼看清每个申请到了哪一步。点列标题上的箭头可以把它折成窄条，点窄条再打开；<b>Rejected</b> 一开始就是折起的。<b>Table</b>（表格）像电子表格一样显示全部信息，点列标题就按它排序。<b>List</b>（列表）把岗位一个接一个列出来。<b>Sort</b> 改变顺序。JobSquirrel 会记住你上次用的是哪一种。
+
+The two buttons at the top corners of the window show or hide the sidebar and the details.
+窗口左上角和右上角的两个按钮，用来显示或隐藏侧栏和详情。
+
+The bar along the bottom shows how many jobs the list holds, and how an update is going. Hide it with <b>View → Hide Status Bar</b> (on Windows and Linux, <b>View → Status Bar</b>).
+底部的状态栏显示列表里有多少个岗位，以及更新的进度。用 <b>View → Hide Status Bar</b> 隐藏它（Windows 和 Linux 上是 <b>View → Status Bar</b>）。
+
+Search
+搜索
+
+Type in <b>Search jobs</b> to find jobs by title, company, place, tag or folder. Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows and Linux) to jump to a job by its title or company.
+在 <b>Search jobs</b> 里输入，按职位、公司、地点、标签或文件夹查找。按 <kbd>⌘</kbd> <kbd>K</kbd>（Windows 和 Linux 上按 <kbd>Ctrl</kbd> <kbd>K</kbd>），按职位或公司直接跳到一个岗位。
+
+Keep track of applications
+跟踪申请进度
+
+Each job has a status:
+每个岗位都有一个状态：
+
+<i style="background:#8a8a8a"></i><b>Saved</b>: new jobs land here.
+<i style="background:#8a8a8a"></i><b>Saved</b>（已保存）：新存的岗位先到这里。
+
+<i style="background:#7b4fc9"></i><b>Interested</b>: you want to apply.
+<i style="background:#7b4fc9"></i><b>Interested</b>（感兴趣）：你想申请。
+
+<i style="background:#2f6fd1"></i><b>Applied</b>: you sent your application.
+<i style="background:#2f6fd1"></i><b>Applied</b>（已申请）：你已经投了。
+
+<i style="background:#a5571a"></i><b>Interview</b>: they want to talk to you.
+<i style="background:#a5571a"></i><b>Interview</b>（面试）：对方想和你谈谈。
+
+<i style="background:#2e8b57"></i><b>Offer</b>: they offered you the job.
+<i style="background:#2e8b57"></i><b>Offer</b>（录用）：对方给了你这份工作。
+
+<i style="background:#b3b3b3"></i><b>Rejected</b>: it didn't work out this time.
+<i style="background:#b3b3b3"></i><b>Rejected</b>（未录用）：这次没成。
+
+Change it with the status menu at the top right of the details, in the popup, or by dragging the card to another column on the Board. When you move a job to <b>Applied</b>, JobSquirrel fills in today as the applied date if it has none.
+可以用详情右上角的状态菜单、弹窗，或在看板上把卡片拖到另一列来改状态。把岗位移到 <b>Applied</b> 时，如果还没有申请日期，JobSquirrel 会填上今天。
+
+Dragging a card from the Applied column to the Interview column changes the job's status.
+把卡片从 Applied 列拖到 Interview 列，岗位的状态就跟着变。
+
+Add more to a job
+给岗位添加更多内容
+
+Click any detail, such as the title, company or salary, to change it. Add the CV and cover letter you sent with <b>+ Add CV</b> and <b>+ Add Cover Letter</b>. The <b>Add</b> row at the bottom adds an applied date, a follow-up, notes, tags or a field of your own with <b>+ Custom field…</b>.
+点职位、公司、薪资等任何一项信息就能修改。用 <b>+ Add CV</b> 和 <b>+ Add Cover Letter</b> 加上你投的简历和求职信。底部的 <b>Add</b> 一行可以加申请日期、跟进、笔记、标签，或用 <b>+ Custom field…</b> 加你自己的栏目。
+
+Keep files with a job
+把文件和岗位放在一起
+
+Click <b>+ Add Files…</b> in a job’s details, or drop a file on the job in the List, on the Board or in its details, and choose what it is: this job’s CV, its cover letter, or one of its files. Click a file to open it; right-click it to rename it or move it to the Trash.
+在岗位详情里点 <b>+ Add Files…</b>，或把文件拖到列表、看板或详情里的岗位上，再选它是什么：这个岗位的简历、求职信，还是普通文件。点文件就能打开；右键点它可以改名或移到回收站。
+
+In the List, click the triangle beside a job, or press <kbd>→</kbd>, to see its saved page, CV, cover letter and files. Double-click one to open it.
+在列表里，点岗位旁的三角，或按 <kbd>→</kbd>，就能看到它存下的页面、简历、求职信和文件。双击打开。
+
+Give a job a follow-up date and JobSquirrel reminds you at 9 am that day, or at the time you choose. For a job still marked Saved or Interested that has a closing date, it also reminds you 3 days before it closes and on the closing day. The bell at the top right lists the reminders of the past week; click one to open its job.
+给岗位设一个跟进日期，JobSquirrel 会在那天早上 9 点，或你选的时间提醒你。状态还是 Saved 或 Interested、又有截止日期的岗位，截止前 3 天和截止当天也会提醒。右上角的铃铛列出过去一周的提醒；点一条就打开那个岗位。
+
+Reminders come while JobSquirrel is running, even with its window closed. Reminders you missed show the next time you open it. To have it running every day, turn on <b>Open JobSquirrel when I log in</b> (on Windows, <b>when I sign in</b>) in Settings.
+JobSquirrel 运行时就会提醒，窗口关着也可以。错过的提醒会在你下次打开时显示。想让它每天都运行，就在 Settings 里打开 <b>Open JobSquirrel when I log in</b>（Windows 上是 <b>when I sign in</b>）。
+
+The saved page
+存下的页面
+
+The <b>Saved Page</b> tab shows the copy of the ad as it was when you saved it. <b>Open Original</b> opens the live ad in your browser, if it is still there. <b>Open Larger</b> shows the copy in a larger window of its own.
+<b>Saved Page</b> 页显示你保存时的广告副本。<b>Open Original</b> 在浏览器里打开原广告（如果还在）。<b>Open Larger</b> 在单独的大窗口里显示副本。
+
+Ask the AI you already use to help with an application: a cover letter, interview questions, or what the employer is really after. JobSquirrel works with <b>Claude Code</b> (with a Claude Pro or Max plan) and <b>Codex</b> (with a ChatGPT plan). You use your own account; JobSquirrel sells no AI.
+用你已经在用的 AI 帮忙准备申请：写求职信、出面试题，或分析雇主真正看重什么。JobSquirrel 支持 <b>Claude Code</b>（需要 Claude Pro 或 Max 套餐）和 <b>Codex</b>（需要 ChatGPT 套餐）。用的是你自己的账号；JobSquirrel 不卖 AI。
+
+Right-click a job and choose <b>Chat About This Job</b>, or select a job and click the <b>Agent</b> button at the top right.
+右键点一个岗位，选 <b>Chat About This Job</b>；或选中岗位，点右上角的 <b>Agent</b> 按钮。
+
+The Agent page lists each AI and says whether you are signed in. Click <b>Open Chat</b>, <b>Continue</b> to go on with your last chat about this job, or <b>Sign In</b>. If an AI is not on your computer, <b>How to Install</b> opens its maker's instructions.
+Agent 页列出每个 AI，并显示你是否已登录。点 <b>Open Chat</b> 开始，点 <b>Continue</b> 接着上次关于这个岗位的聊天，或点 <b>Sign In</b> 登录。电脑上还没有某个 AI 时，<b>How to Install</b> 会打开它官方的安装说明。
+
+The first time, JobSquirrel tells you what the AI will get and asks you. The chat then opens in a terminal inside the app.
+第一次使用时，JobSquirrel 会告诉你 AI 将得到哪些内容，并征求你同意。然后聊天会在软件里的终端中打开。
+
+The AI works in a folder with copies of this job: the ad, your notes, and the CV and cover letter linked to it. To give a CV or cover letter to every chat, tick <b>In every chat</b> beside it in <b>CVs</b> or <b>Cover letters</b> in the sidebar. Other jobs are left out.
+AI 在一个文件夹里工作，里面有这个岗位的副本：广告、你的笔记，以及和它连起来的简历和求职信。想让每次聊天都带上某份简历或求职信，就在侧栏的 <b>CVs</b> 或 <b>Cover letters</b> 里勾选它旁边的 <b>In every chat</b>。其他岗位不会给它。
+
+The AI also gets a short guide to how JobSquirrel works. Ask it how to delete a job or set a reminder, and it tells you the steps in the app, with your system’s shortcuts.
+AI 还会得到一份 JobSquirrel 的简短说明。问它怎么删除岗位或设提醒，它会告诉你软件里的步骤，用的是你系统上的快捷键。
+
+Files the AI makes are under the folder button above the chat; a dot means there is a new one. Open a file, or choose <b>Use as This Job’s CV</b> or <b>Use as This Job’s Cover Letter</b>. Each chat is a tab: double-click its name to rename it, or right-click it and choose <b>Choose Model…</b>.
+AI 做的文件在聊天上方的文件夹按钮里；有新文件时会出现一个小点。可以打开文件，或选 <b>Use as This Job’s CV</b> 或 <b>Use as This Job’s Cover Letter</b>。每个聊天是一个标签页：双击名字可以改名，右键点它可以选 <b>Choose Model…</b>。
+
+JobSquirrel itself sends nothing. What you ask goes to Anthropic (Claude Code) or OpenAI (Codex) under your own account, as when you use them anywhere else.
+JobSquirrel 自己不发送任何内容。你问的内容会以你自己的账号发给 Anthropic（Claude Code）或 OpenAI（Codex），和你在别处使用它们时一样。
+
+Folders
+文件夹
+
+Move your pointer over the sidebar and click <b>+</b> next to <b>Folders</b>, or choose <b>File → New Folder</b>. Type a name and press Return (Enter on Windows and Linux). Put a job in a folder from its details, from <b>Job → Move to Folder</b>, or by dragging it onto the folder in the sidebar. A job lives in one folder; use tags when it belongs in more than one place.
+把鼠标移到侧栏上，点 <b>Folders</b> 旁的 <b>+</b>，或选 <b>File → New Folder</b>。输入名字，按 Return（Windows 和 Linux 上按 Enter）。可以从岗位详情、用 <b>Job → Move to Folder</b>，或把岗位拖到侧栏的文件夹上，把它放进文件夹。一个岗位只在一个文件夹里；要归到多处时，请用标签。
+
+Right-click a folder to see <b>Rename</b>, <b>Delete…</b> and <b>New Folder</b>. You can also double-click a folder to rename it. When you delete a folder, its jobs move to Unfiled and no job is deleted. Right-click a tag or a saved filter and choose <b>Delete…</b> to delete it.
+右键点文件夹，会看到 <b>Rename</b>、<b>Delete…</b> 和 <b>New Folder</b>。双击文件夹也能改名。删除文件夹时，里面的岗位会移到 Unfiled，不会被删除。右键点标签或存下的筛选，选 <b>Delete…</b> 可以删除它。
+
+Libraries
+岗位库
+
+A library is a folder on your computer that holds a set of jobs, for example one for each job hunt. Click the library name at the bottom left to switch library, make a new one, or open one from another place.
+岗位库是你电脑上的一个文件夹，放着一组岗位，比如每次求职用一个。点左下角的岗位库名字，可以切换、新建，或打开放在别处的岗位库。
+
+If you choose a folder that isn't empty and isn't a JobSquirrel library, or type a name that can't be used, JobSquirrel shows why next to a warning sign, on the start page, in the library list and in Settings.
+如果选的文件夹不是空的、也不是 JobSquirrel 岗位库，或输入的名字不能用，JobSquirrel 会在警告标志旁说明原因。开始页、岗位库列表和 Settings 里都是这样。
+
+If a library has been moved or is on a drive that isn't connected, JobSquirrel says it can't find it. Click <b>Locate…</b> to show it where the library is now, or connect the drive and it opens by itself. Nothing in the library is changed.
+岗位库被移走，或在没接上的移动硬盘上时，JobSquirrel 会说找不到它。点 <b>Locate…</b> 指出它现在的位置，或接上硬盘，它会自己打开。岗位库里的内容不会改动。
+
+If your library is in iCloud Drive, Dropbox or OneDrive, a change made on another computer shows here while JobSquirrel is open; when both computers change different details of a job, both are kept.
+如果岗位库在 iCloud Drive、Dropbox 或 OneDrive 里，在另一台电脑上的改动会在 JobSquirrel 开着时显示到这里；两台电脑改了同一岗位的不同信息时，两边的改动都会保留。
+
+Open <a href="https://app.jobsquirrel.nz/">app.jobsquirrel.nz</a> on a computer, phone or tablet. The window is the same as in the app, and your jobs are kept in your account on our server.
+在电脑、手机或平板上打开 <a href="https://app.jobsquirrel.nz/">app.jobsquirrel.nz</a>。窗口和软件里的一样，岗位存在我们服务器上你的账号里。
+
+Make an account
+注册账号
+
+Click <b>Continue with Google</b>. Or click <b>Create an account</b>, fill in your email address and a password, and type in the 6-digit code we email you. Forgot your password? <b>Forgot your password?</b> on the same page sets a new one with a code.
+点 <b>Continue with Google</b>。或点 <b>Create an account</b>，填邮箱和密码，再输入我们发到邮箱的 6 位验证码。忘了密码？点同一页上的 <b>Forgot your password?</b>，用验证码设一个新的。
+
+Add your jobs
+添加岗位
+
+Click <b>+</b> at the top right and fill in the job. Paste the ad’s text into <b>Description</b>, so you still have it when the ad is taken down.
+点右上角的 <b>+</b>，填写岗位。把广告的文字粘贴到 <b>Description</b> 里，这样广告下架后你仍然留着。
+
+From the desktop app: in <b>Settings</b>, click <b>Import Library…</b> and choose your <b>Saved-Jobs</b> folder. This works while the account is empty, and takes jobs, saved ads and documents. The jobs on your computer stay as they are. From a library last opened in 0.1.6, jobs marked Interested come in as <b>Saved</b>.
+从桌面版搬过来：在 <b>Settings</b> 里点 <b>Import Library…</b>，选你的 <b>Saved-Jobs</b> 文件夹。账号里还没有内容时才能这样做，会带上岗位、存下的广告和文档。电脑上的岗位保持不变。如果岗位库上次是用 0.1.6 打开的，标为 Interested 的岗位会变成 <b>Saved</b>。
+
+What is different from the app
+和桌面版有什么不同
+
+The Chrome extension saves into the desktop app only, not into your account.
+Chrome 扩展只存到桌面版，不会存到你的账号里。
+
+Reminders wait under the bell; they don’t come up on your computer.
+提醒在铃铛里等你，不会在电脑上弹出来。
+
+Chats with your AI, and more than one library, are only in the desktop app.
+和 AI 聊天，以及多个岗位库，只有桌面版有。
+
+The two keep separate copies: a change in one doesn’t show in the other. To see jobs from your browser in the desktop app, use <b>Export…</b> below.
+两边各存一份：在一边改了，另一边不会跟着变。想在桌面版里看浏览器版的岗位，请用下面的 <b>Export…</b>。
+
+An account holds up to 600 MB, and one file can be 50 MB. <b>Settings</b> shows how much you use.
+一个账号最多 600 MB，单个文件最大 50 MB。<b>Settings</b> 里显示用了多少。
+
+Take it with you, or delete it
+带走或删除
+
+In <b>Settings</b>, <b>Export…</b> downloads your whole library as a zip file. Unzip it, and the desktop app (0.1.7 or later) opens the folder in it as a library.
+在 <b>Settings</b> 里点 <b>Export…</b>，把整个岗位库下载成一个 zip 文件。解压后，桌面版（0.1.7 或更新）可以把里面的文件夹作为岗位库打开。
+
+<b>Delete Account</b> removes your account and its files. <a href="https://app.jobsquirrel.nz/privacy.html">How we handle your data</a> says what is kept, where and for how long.
+<b>Delete Account</b> 会删除你的账号和文件。<a href="https://app.jobsquirrel.nz/privacy.html">我们如何处理你的数据（英文）</a>说明了保留什么、存在哪里、保留多久。
+
+This is about the desktop app. For JobSquirrel in your browser, read <a href="https://app.jobsquirrel.nz/privacy.html">how we handle your data</a>.
+这里说的是桌面版。浏览器版请看<a href="https://app.jobsquirrel.nz/privacy.html">我们如何处理你的数据（英文）</a>。
+
+Everything stays on your computer, in your library folder: your jobs, the saved pages and your files. No account, no ads. JobSquirrel goes online for two things. Once a day it asks GitHub whether there is a new version, and it downloads new versions from GitHub; GitHub counts the checks, and we see only the daily total. You can turn the check off in <b>Settings</b>. It also goes online when you chat with your own AI.
+所有内容都留在你的电脑上、你的岗位库文件夹里：岗位、存下的页面和你的文件。不用账号，没有广告。JobSquirrel 只为两件事联网。一是每天向 GitHub 问一次有没有新版本，并从 GitHub 下载新版本；GitHub 会统计查询次数，我们只看得到每天的总数。你可以在 <b>Settings</b> 里关掉检查。二是你和自己的 AI 聊天时。
+
+Back up
+备份
+
+Choose <b>File → Export Backup…</b> to save your whole library as one zip file. Keep it somewhere safe, such as an external drive. Your Mac's Time Machine backs up the library folder too.
+选 <b>File → Export Backup…</b>，把整个岗位库存成一个 zip 文件。放在安全的地方，比如移动硬盘。Mac 的“时间机器”也会备份岗位库文件夹。
+
+When a new version of JobSquirrel changes how your library is stored, it backs up the library first and tells you. Click <b>Show Backup</b> to see the copy.
+新版 JobSquirrel 要改变岗位库的存储方式时，会先备份并告诉你。点 <b>Show Backup</b> 查看备份。
+
+Trash
+回收站
+
+<b>Move to Trash</b> takes a job out of your lists without deleting it. To bring it back, open <b>Trash</b> in the sidebar, select the job and click <b>Restore</b>. <b>Empty Trash…</b> deletes the jobs in the Trash for good.
+<b>Move to Trash</b> 把岗位从列表里移走，但不删除。要恢复，就在侧栏打开 <b>Trash</b>，选中岗位，点 <b>Restore</b>。<b>Empty Trash…</b> 会永久删除回收站里的岗位。
+
+The popup says “Open JobSquirrel to save”
+弹窗显示“Open JobSquirrel to save”
+
+The extension can only save when the app is running. Open JobSquirrel, then click <b>Try Again</b>. If it still says this, quit JobSquirrel and Chrome, open JobSquirrel first, then Chrome.
+软件运行时，扩展才能保存。打开 JobSquirrel，再点 <b>Try Again</b>。如果还是这样，把 JobSquirrel 和 Chrome 都退出，先打开 JobSquirrel，再打开 Chrome。
+
+On Linux, a Chrome or Chromium installed as a Snap or Flatpak cannot reach the app. Ubuntu’s own Chromium is a Snap. Install Chrome from google.com/chrome.
+在 Linux 上，以 Snap 或 Flatpak 安装的 Chrome 或 Chromium 连不上软件。Ubuntu 自带的 Chromium 就是 Snap。请从 google.com/chrome 安装 Chrome。
+
+Some details are missing after I click the squirrel
+点了松鼠，有些信息没填上
+
+Some sites don't put every detail where JobSquirrel can read it. In the popup, click <b>Add</b> or <b>Edit details ▾</b>. Type the detail in, or click <b>Select</b> next to the box, highlight the detail on the page and click <b>Use selection</b>.
+有些网站没有把信息全放在 JobSquirrel 能读到的地方。在弹窗里点 <b>Add</b> 或 <b>Edit details ▾</b>，自己输入；或点框旁边的 <b>Select</b>，在页面上选中那段文字，再点 <b>Use selection</b>。
+
+The saved page has no pictures
+存下的页面没有图片
+
+You clicked <b>Save text only this time</b>, said no to Chrome's message, or chose <b>Keep text only</b> in the extension's settings. If you said no, the popup asks again on your next save. To check the setting, right-click the squirrel and choose <b>Options</b>.
+你可能点了 <b>Save text only this time</b>，在 Chrome 的提示里选了不允许，或在扩展的设置里选了 <b>Keep text only</b>。如果当时没有允许，下次保存时弹窗会再问。要检查设置，右键点松鼠，选<b>选项</b>。
+
+The popup says Chrome's own pages can't be saved
+弹窗说 Chrome 自己的页面不能保存
+
+JobSquirrel only saves normal web pages. It can't save Chrome's own pages, such as a new tab or the settings. Open a job ad, then click the squirrel again.
+JobSquirrel 只能保存普通网页，不能保存 Chrome 自己的页面，如新标签页或设置。打开一则招聘广告，再点松鼠。
+
+Still stuck?
+还是不行？
+
+<a href="contact.html">Tell us</a>: in the app, <b>Help → Send Feedback…</b> opens the same page.
+<a href="contact.html">告诉我们</a>：在软件里选 <b>Help → Send Feedback…</b> 会打开同一个页面。
+
+Windows and Linux
+Windows 和 Linux
+
+Show as Board
+显示为看板
+
+Show as Table
+显示为表格
+
+Show as List
+显示为列表
+
+Search jobs
+搜索岗位
+
+Quick Open: jump to a job by its title or company
+Quick Open：按职位或公司跳到岗位
+
+New folder
+新建文件夹
+
+Show or hide the sidebar
+显示或隐藏侧栏
+
+Show or hide the right panel, with the job details
+显示或隐藏右边的岗位详情
+
+Show or hide the status bar
+显示或隐藏状态栏
+
+Open Settings
+打开设置
+
+Select the job above or below
+选中上一个或下一个岗位
+
+<kbd>⌘</kbd>-click or <kbd>⇧</kbd>-click
+按住 <kbd>⌘</kbd> 或 <kbd>⇧</kbd> 点击
+
+<kbd>Ctrl</kbd>-click or <kbd>⇧</kbd>-click
+按住 <kbd>Ctrl</kbd> 或 <kbd>⇧</kbd> 点击
+
+Select several jobs, to move them to a folder or the Trash together
+选中多个岗位，一起移到文件夹或回收站
+
+Move the job to the next or previous status
+把岗位移到下一个或上一个状态
+
+Move the job to the Trash
+把岗位移到回收站
+
+Chat about this job
+和 AI 聊这个岗位
+
+Open this help
+打开本帮助
+
+Close a menu or the job card on the Board
+关闭菜单或看板上的岗位卡片
+
+<kbd>Alt</kbd> or <kbd>F10</kbd>
+<kbd>Alt</kbd> 或 <kbd>F10</kbd>
+
+Open the menu
+打开菜单
+
+JobSquirrel · Made in New Zealand
+JobSquirrel · 产自新西兰
+
+<a href="contact.html">Contact</a> · <a href="https://github.com/foxnz/landfern">GitHub</a>
+<a href="contact.html">联系我们</a> · <a href="https://github.com/foxnz/landfern">GitHub</a>
+
+Contact JobSquirrel
+联系 JobSquirrel
+
+Tell us what is broken, confusing or missing in JobSquirrel.
+JobSquirrel 有什么坏了、看不懂或缺少的，请告诉我们。
+
+Tell us
+告诉我们
+
+JobSquirrel is in beta. If something is broken, confusing or missing, we want to know.
+JobSquirrel 还在测试中。有什么坏了、看不懂或缺少的，我们都想知道。用中文写也可以。
+
+What helps us fix it
+这些能帮我们更快修好
+
+What you clicked, and what happened.
+你点了什么，结果怎样。
+
+In your browser: which browser, and on what computer or phone.
+浏览器版：哪个浏览器，在什么电脑或手机上。
+
+The desktop app: Mac, Windows or Linux, and the version (on a Mac, <b>JobSquirrel → About JobSquirrel</b>; on Windows and Linux, <b>☰ → Help → About JobSquirrel</b>).
+桌面版：Mac、Windows 还是 Linux，以及版本号（Mac 上看 <b>JobSquirrel → About JobSquirrel</b>；Windows 和 Linux 上看 <b>☰ → Help → About JobSquirrel</b>）。
+
+A screenshot, or the link of the job ad.
+一张截图，或招聘广告的链接。
+
+If we ask for it: <b>Help → Open Log</b> (on Windows and Linux, under <b>☰</b>). It can name files in your library, so read it before you send it.
+如果我们问你要：<b>Help → Open Log</b>（Windows 和 Linux 上在 <b>☰</b> 里）。里面可能有你岗位库里的文件名，发送前请先看一遍。
+
+Squirrel looking at a job ad
+松鼠在看一则招聘广告
+
+Squirrel sending off a paper plane
+松鼠放出一架纸飞机
+
+Nervous squirrel in a tie holding a CV
+打着领带、有点紧张的松鼠拿着简历
+
+Squirrel in a party hat holding an offer
+戴着派对帽的松鼠拿着录用通知
+
+Squirrel sighing, holding an acorn
+叹着气的松鼠抱着一颗松果
+
+A hand-drawn squirrel holding a job ad. Click it to drop an acorn.
+手绘的松鼠拿着一则招聘广告。点一下，会掉下一颗松果。
