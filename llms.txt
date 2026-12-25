@@ -1,8 +1,10 @@
 # JobSquirrel
 
-> JobSquirrel is a free (during the beta) job hunting app for Mac, Windows and Linux, with a Chrome extension. Click the squirrel in Chrome's toolbar on a job ad, and JobSquirrel saves the job's details and a full copy of the ad into a library folder on your own computer. It then keeps every application, status, deadline, reminder, CV and cover letter in one place. No account, no ads: your jobs stay on your computer, and we can’t see them.
+> JobSquirrel is a free (during the beta) job hunting app for Mac, Windows and Linux, with a Chrome extension. Click the squirrel in Chrome's toolbar on a job ad, and JobSquirrel saves the job's details and a full copy of the ad into a library folder on your own computer. It then keeps every application, status, deadline, reminder, CV and cover letter in one place. No account, no ads: your jobs stay on your computer, and we can’t see them. JobSquirrel also works in a browser at https://app.jobsquirrel.nz, with an account.
 
-JobSquirrel has two parts, and you need both: the app (macOS 14 or later; Windows 10 or 11, 64-bit; Linux 64-bit Intel or AMD, as a .deb for Ubuntu, Debian and Linux Mint or an AppImage for others) and the Chrome extension, which saves into the app. It fills in job details on Seek, Trade Me Jobs, LinkedIn, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette; on any other job page it keeps a copy and fills in at least the title. The app goes online only to check GitHub once a day for a new version (this can be turned off in Settings), to download new versions, and when you chat with your own AI.
+On a computer JobSquirrel has two parts, and you need both: the app (macOS 14 or later; Windows 10 or 11, 64-bit; Linux 64-bit Intel or AMD, as a .deb for Ubuntu, Debian and Linux Mint or an AppImage for others) and the Chrome extension, which saves into the app. It fills in job details on Seek, Trade Me Jobs, LinkedIn, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette; on any other job page it keeps a copy and fills in at least the title. The desktop app goes online only to check GitHub once a day for a new version (this can be turned off in Settings), to download new versions, and when you chat with your own AI.
+
+In a browser (https://app.jobsquirrel.nz/) there is nothing to install, and it works on a phone or tablet too. You sign in with Google or an email address, and your library, up to 600 MB, is kept on a server in Sydney, Australia. You type or paste jobs in, or import a library folder from the desktop app. The Chrome extension saves into the desktop app only; the two don’t sync; chats with an AI are only in the desktop app. There is no phone app yet.
 
 ## Install
 
@@ -18,12 +20,14 @@ JobSquirrel has two parts, and you need both: the app (macOS 14 or later; Window
 - [Find your jobs](https://jobsquirrel.nz/help.html#find): sidebar, filters, saved filters, Board, Table and List, search and Quick Open
 - [Keep track of applications](https://jobsquirrel.nz/help.html#track): statuses, CVs and cover letters, reminders and the saved page
 - [Chat about a job with your own AI](https://jobsquirrel.nz/help.html#chat): Claude Code or Codex opens inside JobSquirrel with copies of the job, under your own account
+- [In your browser](https://jobsquirrel.nz/help.html#web): make an account, add or import jobs, and what is different from the desktop app
 - [Folders and libraries](https://jobsquirrel.nz/help.html#folders): folders and tags for your jobs, and a library for each job hunt
 - [Keyboard shortcuts](https://jobsquirrel.nz/help.html#keys): shortcuts for Mac, and for Windows and Linux
 
 ## Privacy
 
-- [Your data](https://jobsquirrel.nz/help.html#data): what stays on your computer, the only times the app goes online, backups and the Trash
+- [In your browser: privacy](https://app.jobsquirrel.nz/privacy.html): what the server keeps, where, for how long, and how to export or delete it
+- [Your data, desktop app](https://jobsquirrel.nz/help.html#data): what stays on your computer, the only times the app goes online, backups and the Trash
 
 ## Help
 

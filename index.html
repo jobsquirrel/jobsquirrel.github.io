@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JobSquirrel: your all-in-one job hunting dashboard</title>
-<meta name="description" content="Your personal all-in-one job hunting dashboard. An app that saves the job ads you find, then keeps every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows and Linux.">
+<meta name="description" content="Your personal all-in-one job hunting dashboard. Save the job ads you find, then keep every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows, Linux and in your browser.">
 <link rel="canonical" href="https://jobsquirrel.nz/">
 <link rel="icon" href="squirrel.svg" type="image/svg+xml">
 <meta name="theme-color" content="#fff8f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16110d" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="JobSquirrel: your all-in-one job hunting dashboard">
-<meta property="og:description" content="Save the job ads you find. Keep every application, deadline, interview and CV in one place, on your own computer.">
+<meta property="og:description" content="Save the job ads you find. Keep every application, deadline, interview and CV in one place, on your own computer or in your browser.">
 <meta property="og:url" content="https://jobsquirrel.nz/">
 <meta property="og:image" content="https://jobsquirrel.nz/media/og-board.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,12 +25,12 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "JobSquirrel",
-  "operatingSystem": "macOS, Windows, Linux",
+  "operatingSystem": "macOS, Windows, Linux, Web browser",
   "applicationCategory": "BusinessApplication",
   "url": "https://jobsquirrel.nz/",
   "image": "https://jobsquirrel.nz/media/og-board.jpg",
   "screenshot": ["https://jobsquirrel.nz/media/mac-board.webp", "https://jobsquirrel.nz/media/mac-list.webp", "https://jobsquirrel.nz/media/ext-popup.webp"],
-  "description": "Your personal all-in-one job hunting dashboard. An app that saves the job ads you find, then keeps every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows and Linux.",
+  "description": "Your personal all-in-one job hunting dashboard. Save the job ads you find, then keep every application, deadline, interview and CV in one place. Free during the beta, for Mac, Windows, Linux and in your browser.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NZD" }
 }
 </script>
@@ -45,7 +45,55 @@
       "name": "What do I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak."
+        "text": "On your computer, two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak. In your browser, only an account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, during the beta, and there are no ads. The desktop app needs no account; JobSquirrel in your browser does."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are my jobs kept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With the desktop app, in a library folder on your computer that you choose when you first open it, as plain files: one folder per job, with its details and the saved copy of the ad. Export Backup… puts the whole library in one zip file. More in Your data. In your browser, in your account on our server in Sydney, Australia: how we handle your data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I move my jobs from the desktop app to my browser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Make an account, then choose Import Library… and your Saved-Jobs folder. It copies your jobs, saved ads and documents into an empty account; the ones on your computer stay as they are. After that the two are separate: a change in one doesn’t show in the other. The desktop app can’t show jobs you added in your browser yet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the Chrome extension save into my browser account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. It saves into the desktop app. In your browser, click + and type the job in, or paste the ad’s text and link."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a phone app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. On a phone or tablet, open app.jobsquirrel.nz in its browser and sign in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which job sites work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JobSquirrel fills in the details on Seek, LinkedIn, Trade Me Jobs, Indeed, SEEK Grad, Prosple, Student Job Search, SEEK Volunteer, Hays and Education Gazette. On any other job page it keeps a full copy and fills in at least the title; you add the rest. Supported sites"
       }
     },
     {
@@ -69,7 +117,7 @@
       "name": "Can an AI help me with an application?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, the one you already pay for. Right-click a job and choose Chat About This Job: Claude Code or Codex opens with a copy of the ad, your notes and your CV, signed in as you. More in Chat with your AI."
+        "text": "Yes, in the desktop app, with the AI you already pay for. Right-click a job and choose Chat About This Job: Claude Code or Codex opens with a copy of the ad, your notes and your CV, signed in as you. More in Chat with your AI."
       }
     },
     {
@@ -91,10 +139,12 @@
     <a class="brand" href="/"><img src="squirrel.svg" alt="" width="36" height="30"> JobSquirrel</a>
     <nav aria-label="Main">
       <a href="#features">Features</a>
+      <a href="#web">In your browser</a>
       <a href="#extension">Extension</a>
       <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
       <a href="help.html">Help</a>
+      <a href="https://app.jobsquirrel.nz/">Sign in</a>
     </nav>
     <a class="btn small primary" href="#download">Download</a>
   </div>
@@ -103,14 +153,14 @@
 <main id="main">
   <section class="hero">
     <div class="wrap">
-      <p class="pill">Free during the beta · No account · Mac, Windows and Linux</p>
+      <p class="pill">Free during the beta · Mac, Windows, Linux and your browser</p>
       <h1>Your personal all-in-one<br> job hunting dashboard.</h1>
-      <p class="sub">Save the job ads you find from Chrome. JobSquirrel keeps every application, deadline, interview and CV in one place, on your own computer.</p>
+      <p class="sub">Save the job ads you find. JobSquirrel keeps every application, deadline, interview and CV in one place: on your own computer, or in your browser.</p>
       <div class="cta">
         <a class="btn primary big" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
-        <a class="btn big" href="#download">Other systems and the Chrome extension</a>
+        <a class="btn big" data-web href="https://app.jobsquirrel.nz/">Use it in your browser</a>
       </div>
-      <p class="fine">macOS 14 or later · Windows 10 or 11 · Linux x64 (.deb or AppImage) · Works with Google Chrome</p>
+      <p class="fine">macOS 14 or later · Windows 10 or 11 · Linux x64 · <a href="#download">All downloads and the Chrome extension</a></p>
     </div>
     <div class="wrap wide">
       <div class="tour">
@@ -127,7 +177,7 @@
           <div class="tour-shot" data-shot="list" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-list-dark.webp" type="image/webp"><img src="media/mac-list.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The List with a job selected, and its details at the right: status, salary, stars, folder, closing date, follow-up, next step, tags and CV."></picture></div>
           <div class="tour-shot" data-shot="saved" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-saved-page-dark.webp" type="image/webp"><img src="media/mac-saved-page.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job selected in the list, with its saved copy of the ad at the right, as the ad showed it."></picture></div>
           <div class="tour-shot" data-shot="ext" hidden><picture><source media="(prefers-color-scheme: dark)" srcset="media/ext-popup-dark.webp" type="image/webp"><img src="media/ext-popup.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A job ad in Chrome with the JobSquirrel popup open: Saved to JobSquirrel, with folder, status and tags, and a Show in App button."></picture></div>
-          <figcaption>The app on macOS with a demo library of made-up jobs.</figcaption>
+          <figcaption>The desktop app on macOS with a demo library of made-up jobs.</figcaption>
         </figure>
       </div>
     </div>
@@ -143,9 +193,9 @@
 
   <section class="forms" id="forms">
     <div class="wrap">
-      <p class="eyebrow">Two parts, one flow</p>
+      <p class="eyebrow">On your computer</p>
       <h2>A desktop app, and a Chrome extension that feeds it.</h2>
-      <p class="lead">You need both. The extension saves the ad you are reading; the app keeps your job library on your computer, where you track every application.</p>
+      <p class="lead">They work together. The extension saves the ad you are reading; the app keeps your job library on your computer, where you track every application.</p>
       <div class="form-cards">
         <a class="form-card" href="#features">
           <div class="form-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1 19h22"/></svg><div><h3>The desktop app</h3><p>Mac, Windows and Linux</p></div></div>
@@ -161,10 +211,42 @@
     </div>
   </section>
 
+  <section id="web" class="tinted">
+    <div class="wrap">
+      <article class="feature first">
+        <div class="feature-text">
+          <p class="eyebrow">In your browser</p>
+          <h2>Nothing to install? Use it in your browser.</h2>
+          <p>The same Board, Table and List, notes, interviews, CVs and saved ads, with an account you can open from any computer, phone or tablet.</p>
+          <ul class="points"><li>Sign in with Google or your email address</li><li>Already use the desktop app? <b>Import Library…</b> copies your jobs in</li><li>Download everything, or delete your account, in <b>Settings</b></li></ul>
+          <div class="cta left"><a class="btn primary" href="https://app.jobsquirrel.nz/">Open JobSquirrel in your browser</a></div>
+        </div>
+        <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/web-board-dark.webp" type="image/webp"><img src="media/web-board.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="JobSquirrel in a browser at app.jobsquirrel.nz: the Board with jobs in columns by status, and the sidebar with folders, tags and documents."></picture><figcaption>app.jobsquirrel.nz with made-up jobs.</figcaption></figure>
+      </article>
+      <div class="which">
+        <h3 id="which">Which one is for you?</h3>
+        <p class="lead">You can use either, or both. They keep separate copies: a change in one doesn’t show in the other.</p>
+        <table aria-labelledby="which">
+          <thead><tr><td></td><th scope="col">Desktop app</th><th scope="col">In your browser</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Save an ad</th><td data-label="Desktop app">One click in Chrome, with a full copy of the ad</td><td data-label="In your browser">Type it in, or paste the ad’s text and link</td></tr>
+            <tr><th scope="row">Where your jobs are</th><td data-label="Desktop app">In a folder on your computer</td><td data-label="In your browser">In your account on our server, up to 600 MB</td></tr>
+            <tr><th scope="row">Account</th><td data-label="Desktop app">None</td><td data-label="In your browser">Continue with Google, or your email address</td></tr>
+            <tr><th scope="row">Reminders</th><td data-label="Desktop app">From your computer, while JobSquirrel is running</td><td data-label="In your browser">Under the bell, when you have it open</td></tr>
+            <tr><th scope="row">Chat about a job with your own AI</th><td data-label="Desktop app">Yes</td><td data-label="In your browser">No</td></tr>
+            <tr><th scope="row">Without the internet</th><td data-label="Desktop app">Yes</td><td data-label="In your browser">No</td></tr>
+            <tr><th scope="row">On a phone or tablet</th><td data-label="Desktop app">No</td><td data-label="In your browser">Yes, in the phone’s browser</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section id="features">
     <div class="wrap">
       <p class="eyebrow">Features</p>
       <h2>From the ad you spot to the offer you sign.</h2>
+      <p class="lead">This is the desktop app. Most of it works in your browser too: <a href="#which">what is different</a>.</p>
       <article class="feature" id="save">
         <div class="feature-text">
           <p class="eyebrow">Save</p>
@@ -190,7 +272,7 @@
           <p class="eyebrow">Track</p>
           <h3>Board, Table or List: track it your way.</h3>
           <p>Drag a card from Applied to Interview and the job follows. Switch to a Table to compare jobs at a glance, or a List for the details.</p>
-          <ul class="points"><li>Statuses from Saved to Offer, and your own</li><li>Sort and filter by status, company, location, folder, tag or site</li><li><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd> to switch views (<kbd>Ctrl</kbd> on Windows and Linux)</li></ul>
+          <ul class="points"><li>Statuses from Interested to Offer, and your own</li><li>Sort and filter by status, company, location, folder, tag or site</li><li><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd> to switch views (<kbd>Ctrl</kbd> on Windows and Linux)</li></ul>
         </div>
         <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-table-dark.webp" type="image/webp"><img src="media/mac-table.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Table view: title, company, status, excitement stars, next step and closing date for each job."></picture><figcaption>The Table, with the details panel hidden.</figcaption></figure>
       </article>
@@ -200,7 +282,7 @@
           <p class="eyebrow">Details</p>
           <h3>Everything about a job, in one panel.</h3>
           <p>Salary, closing date, the date you applied and the next step. Rate how keen you are, write notes, and keep a record of each interview: when, which round, who with, and what they asked.</p>
-          <ul class="points"><li>Interviews, stars, next step and notes</li><li>Fields of your own, and files kept with the job</li><li>A history of every status change</li></ul>
+          <ul class="points"><li>Interviews, stars, next step and notes</li><li>Fields of your own, and the CV and cover letter you sent</li><li>A history of every status change</li></ul>
         </div>
         <figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="media/mac-interviews-dark.webp" type="image/webp"><img src="media/mac-interviews.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The details panel showing two interviews for a job: a phone screen and a technical round, each with date, who it was with and notes."></picture><figcaption>Interviews in the details panel.</figcaption></figure>
       </article>
@@ -267,7 +349,7 @@
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="16" rx="1"/><path d="M17 5l3.5 14"/></svg><h3>Several libraries</h3><p>Keep this year’s hunt apart from the last one.</p></div>
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><h3>Back up in one go</h3><p><b>Export Backup…</b> puts a whole library in one zip file.</p></div>
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><h3>A Trash</h3><p>Deleted by mistake? Restore it.</p></div>
-        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg><h3>Files with each job</h3><p>Add your own files to any job.</p></div>
+        <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg><h3>Works offline</h3><p>On your computer, your jobs and saved ads open without the internet.</p></div>
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></svg><h3>Updates in the app</h3><p>A card shows what is new. Click <b>Update</b>, then restart.</p></div>
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></svg><h3>Light and dark</h3><p>Follows your computer, or choose one in Settings.</p></div>
         <div class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg><h3>Keyboard shortcuts</h3><p>Keys for the things you do most. <a href="help.html#keys">See them</a></p></div>
@@ -381,15 +463,16 @@
   <section id="privacy" class="tinted">
     <div class="wrap privacy">
       <div>
-        <p class="eyebrow">Local-first</p>
-        <h2>Your job hunt stays on your computer.</h2>
-        <p class="lead">Your job hunt is your business. Your jobs are plain files in a folder you choose: we can’t see them, and we don’t want to.</p>
-        <p><a href="help.html#data">What stays on your computer, and the only times the app goes online</a></p>
+        <p class="eyebrow">Your data</p>
+        <h2>Your job hunt is your business.</h2>
+        <p class="lead">With the desktop app, your jobs stay on your computer, and we can’t see them. In your browser, they are kept on our server so that you can reach them from any device. No ads, no tracking, and we don’t sell or share them, in either one.</p>
+        <p><a href="help.html#data">The desktop app: what stays on your computer</a><br><a href="https://app.jobsquirrel.nz/privacy.html">In your browser: the privacy page</a></p>
       </div>
       <ul class="promises">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v5h8V4M7 20v-6h10v6"/></svg><div><h3>Plain files, your folder</h3><p>Each job is a folder with its details and its saved copy of the ad. Yours to back up and keep.</p></div></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><div><h3>No account, no ads</h3><p>Nothing to sign up for. Nothing to sell you.</p></div></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><h3>Online only when it must be</h3><p>The extension reads a job ad only when you click it. Once a day the app asks GitHub for the newest version; GitHub counts these checks and we see only the daily total. Turn it off in <b>Settings</b>.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v5h8V4M7 20v-6h10v6"/></svg><div><h3>Desktop: plain files, your folder</h3><p>Each job is a folder with its details and its saved copy of the ad. Yours to back up and keep.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><div><h3>Desktop: no account</h3><p>Nothing to sign up for. Install it and start.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><h3>Desktop: online only when it must be</h3><p>The extension reads a job ad only when you click it. Once a day the app asks GitHub for the newest version; GitHub counts these checks and we see only the daily total. Turn it off in <b>Settings</b>.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div><h3>In your browser: yours to take or delete</h3><p>Your library is on a server in Sydney, with an encrypted connection and disk. <b>Settings</b> has Export for all of it, and Delete Account.</p></div></li>
       </ul>
     </div>
   </section>
@@ -414,7 +497,7 @@
     <div class="wrap">
       <p class="eyebrow">Download</p>
       <h2>Get JobSquirrel. It’s free during the beta.</h2>
-      <p class="lead">Install the app for your system, then add the Chrome extension. Every release, with checksums, is on <a href="https://github.com/foxnz/landfern/releases/latest">our download page</a>.</p>
+      <p class="lead">Install the app for your system, then add the Chrome extension. Or <a href="https://app.jobsquirrel.nz/">use it in your browser</a>, with nothing to install. Every release, with checksums, is on <a href="https://github.com/foxnz/landfern/releases/latest">our download page</a>.</p>
       <div class="downloads" id="downloads">
         <div class="dl-card">
           <div class="dl-head"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1 19h22"/></svg><h3>macOS</h3></div>
@@ -446,15 +529,27 @@
       <h2>Questions</h2>
       <details>
         <summary>What do I need?</summary>
-        <p>Two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak.</p>
+        <p>On your computer, two downloads: the JobSquirrel app and its Chrome extension. The app runs on a Mac with macOS 14 or later, a 64-bit PC with Windows 10 or 11, or a 64-bit Intel or AMD PC with Linux. And Google Chrome; on Linux, from google.com/chrome, not a Snap or Flatpak. In your browser, only an account.</p>
       </details>
       <details>
         <summary>Is it free?</summary>
-        <p>Yes, during the beta. There is no account and no ads.</p>
+        <p>Yes, during the beta, and there are no ads. The desktop app needs no account; JobSquirrel in your browser does.</p>
       </details>
       <details>
         <summary>Where are my jobs kept?</summary>
-        <p>In a library folder on your computer that you choose when you first open the app, as plain files: one folder per job, with its details and the saved copy of the ad. <b>Export Backup…</b> puts the whole library in one zip file. More in <a href="help.html#data">Your data</a>.</p>
+        <p>With the desktop app, in a library folder on your computer that you choose when you first open it, as plain files: one folder per job, with its details and the saved copy of the ad. <b>Export Backup…</b> puts the whole library in one zip file. More in <a href="help.html#data">Your data</a>. In your browser, in your account on our server in Sydney, Australia: <a href="https://app.jobsquirrel.nz/privacy.html">how we handle your data</a>.</p>
+      </details>
+      <details>
+        <summary>Can I move my jobs from the desktop app to my browser?</summary>
+        <p>Yes. Make an account, then choose <b>Import Library…</b> and your <b>Saved-Jobs</b> folder. It copies your jobs, saved ads and documents into an empty account; the ones on your computer stay as they are. After that the two are separate: a change in one doesn’t show in the other. The desktop app can’t show jobs you added in your browser yet.</p>
+      </details>
+      <details>
+        <summary>Does the Chrome extension save into my browser account?</summary>
+        <p>Not yet. It saves into the desktop app. In your browser, click <b>+</b> and type the job in, or paste the ad’s text and link.</p>
+      </details>
+      <details>
+        <summary>Is there a phone app?</summary>
+        <p>Not yet. On a phone or tablet, open app.jobsquirrel.nz in its browser and sign in.</p>
       </details>
       <details>
         <summary>Which job sites work?</summary>
@@ -470,7 +565,7 @@
       </details>
       <details>
         <summary>Can an AI help me with an application?</summary>
-        <p>Yes, the one you already pay for. Right-click a job and choose <b>Chat About This Job</b>: Claude Code or Codex opens with a copy of the ad, your notes and your CV, signed in as you. More in <a href="help.html#chat">Chat with your AI</a>.</p>
+        <p>Yes, in the desktop app, with the AI you already pay for. Right-click a job and choose <b>Chat About This Job</b>: Claude Code or Codex opens with a copy of the ad, your notes and your CV, signed in as you. More in <a href="help.html#chat">Chat with your AI</a>.</p>
       </details>
       <details>
         <summary>The extension says JobSquirrel isn’t running</summary>
@@ -507,6 +602,7 @@
       <p class="lead">It’s free, and in beta. Something broken, confusing or missing? Tell us, and a person reads it.</p>
       <div class="cta">
         <a class="btn primary big" data-app href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel.dmg">Download for Mac</a>
+        <a class="btn big" data-web href="https://app.jobsquirrel.nz/">Use it in your browser</a>
         <a class="btn big" href="#download">All downloads</a>
         <a class="btn big ghost" href="contact.html">Send feedback</a>
       </div>
@@ -520,7 +616,7 @@
       <a class="brand" href="/"><img src="squirrel.svg" alt="" width="32" height="27"> JobSquirrel</a>
       <p>Your personal job hunting dashboard. Made in New Zealand, which has no wild squirrels. Now it has one.</p>
     </div>
-    <div><h4>Product</h4><a href="#features">Features</a><a href="#extension">Chrome extension</a><a href="#download">Download</a><a href="https://github.com/foxnz/landfern/releases">Release notes</a></div>
+    <div><h4>Product</h4><a href="#features">Features</a><a href="#web">In your browser</a><a href="#extension">Chrome extension</a><a href="#download">Download</a><a href="https://github.com/foxnz/landfern/releases">Release notes</a></div>
     <div><h4>Help</h4><a href="help.html">Help</a><a href="help.html#keys">Keyboard shortcuts</a><a href="help.html#trouble">Something wrong?</a><a href="contact.html">Contact</a></div>
     <div><h4>Project</h4><a href="#privacy">Privacy</a><a href="https://github.com/foxnz/landfern">GitHub</a></div>
   </div>
@@ -534,6 +630,11 @@
   if (app) for (const b of document.querySelectorAll("[data-app]")) {
     b.href = b.href.replace("JobSquirrel.dmg", app[0]);
     b.textContent = app[1];
+  }
+  // A phone or tablet can't run the desktop app: there the browser version is the main button.
+  if (/iphone|ipad|ipod|android/i.test(navigator.userAgent) || (sys.startsWith("mac") && navigator.maxTouchPoints > 1)) {
+    for (const b of document.querySelectorAll("[data-app]")) b.hidden = true;
+    for (const b of document.querySelectorAll("[data-web]")) b.classList.add("primary");
   }
 
   // The tour at the top: tabs switch the picture; arrow keys move between tabs.

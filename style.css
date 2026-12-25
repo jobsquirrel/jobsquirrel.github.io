@@ -127,6 +127,18 @@ section.tinted { background: var(--bg-2); border-top: 1px solid var(--line); bor
 .points li::before { content: ""; position: absolute; left: 0; top: .32em; width: 1.05em; height: 1.05em; border-radius: 50%; background: var(--accent-soft)
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23c9691d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 70% no-repeat; }
 
+.feature.first { margin-top: 0; }
+[hidden] { display: none !important; }
+
+/* Desktop app or browser: what is different */
+.which { margin-top: 72px; }
+.which h3 { font-size: 1.45rem; letter-spacing: -.02em; margin: 0 0 8px; }
+.which table { width: 100%; margin-top: 24px; border-collapse: separate; border-spacing: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.which th, .which td { text-align: left; vertical-align: top; padding: 14px 20px; border-top: 1px solid var(--line); font-size: .98rem; }
+.which thead th, .which thead td { border-top: 0; font-weight: 700; }
+.which tbody th { width: 28%; font-weight: 600; }
+.which tbody td { width: 36%; color: var(--muted); }
+
 /* Small cards */
 .grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 40px; }
 .mini { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
@@ -245,6 +257,16 @@ svg .qmark { fill: var(--ink); }
   .form-cards, .privacy, .setup { grid-template-columns: 1fr; gap: 28px; }
   .site-header nav { display: none; }
   .site-header .btn { margin-left: auto; }
+}
+@media (max-width: 1000px) and (min-width: 861px) { .site-header nav { gap: 14px; } }
+@media (max-width: 640px) {
+  .which thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .which table, .which tbody, .which tr, .which tbody th, .which tbody td { display: block; width: auto; }
+  .which tr { padding: 14px 16px; border-top: 1px solid var(--line); }
+  .which tr:first-child { border-top: 0; }
+  .which tbody th, .which tbody td { padding: 0; border: 0; }
+  .which tbody td { margin-top: 6px; }
+  .which tbody td::before { content: attr(data-label) ": "; color: var(--fg); font-weight: 600; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
