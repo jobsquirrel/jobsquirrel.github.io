@@ -301,3 +301,9 @@ header.top nav { margin-left: auto; margin-right: 20px; }
 /* Chinese: its own sans fonts, and no letters pulled together. */
 :lang(zh) { --sans: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
 :lang(zh) :is(h1, h2, h3) { letter-spacing: 0; text-wrap: balance; }
+
+/* Chinese headings break after punctuation, not inside a word. */
+:lang(zh) :is(h1, h2, h3) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

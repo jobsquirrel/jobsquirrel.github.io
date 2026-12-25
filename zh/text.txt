@@ -137,7 +137,7 @@ Saving a job ad into a demo library. Anything the page doesn’t show, you can a
 把一则招聘广告存进示例岗位库。页面上没有的信息，可以在弹窗里补上。
 
 Nothing to install? Use it in your browser.
-不想安装？在浏览器里就能用。
+不想安装？用浏览器也行。
 
 The same Board, Table and List, notes, interviews, CVs and saved ads, with an account you can open from any computer, phone or tablet.
 同样的看板、表格和列表，同样的笔记、面试、简历和存下的广告。有一个账号，就能在任何电脑、手机或平板上打开。
